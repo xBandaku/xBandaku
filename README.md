@@ -27,17 +27,17 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=d09ef7a57d66" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
-  <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=3ee8520e24df" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=aa239a9262bc" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
+  <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=8e388365f421" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
 <summary>Girl Life mods (18+)</summary>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=a4cf88293a08" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
-  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=72d0f440d665" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
+  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=d225ce7301ce" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
+  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=1d2dfcb98c4b" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
 </p>
 
 </details>
@@ -46,8 +46,8 @@
 <summary>Projects I've contributed to</summary>
 
 <p align="center">
-  <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=5d11ddd58f36" width="32%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
-  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=49107451c61b" width="32%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
+  <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=afa7ccc3f589" width="32%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
+  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=0b63a9ccd6df" width="32%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
 </p>
 
 <!-- contributed:start -->
