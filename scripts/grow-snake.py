@@ -81,7 +81,7 @@ def update_snake(path):
 
     rules = [
         ROUTE_MARKER,
-        palette[0],
+        re.sub(r"--cb:[^;}]+", "--cb:#8080800a", palette[0]),
         re.sub(r"animation:[^;}]*(?:;|(?=\}))", "", cell_style[0]),
         f"@keyframes snake-track{{{''.join(moves)}}}",
         ".snake-segment{fill:var(--cs);shape-rendering:geometricPrecision}",

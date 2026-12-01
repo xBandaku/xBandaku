@@ -1,4 +1,4 @@
-# Hey, I'm xPandaku 🐼
+# Hey, I'm xPandaku
 
 ![xPandaku — Windows tools, mods, and desktop customization](assets/banner.svg)
 
@@ -10,31 +10,25 @@
 
 I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 
-## 📘 Featured projects
+## Featured projects
 
 <p>
-  <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=d178753a2858" width="48%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
+  <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=a1c93c471290" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
+  <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=7bbba449e914" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=78ffb985d450" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
-
-[Download HUD Live OLED](https://github.com/xBandaku/HUD-Live-OLED/releases/latest) · [Build and release instructions](https://github.com/xBandaku/HUD-Live-OLED#release-packages)
-
-<p>
-  <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=374493d0b405" width="48%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-</p>
-
-[Install HideOwnStreamPreview](https://github.com/xBandaku/HideOwnStreamPreview#installation)
 
 <details>
 <summary>Girl Life mods (18+)</summary>
 
 <p>
-  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=fa1e701c40a4" width="48%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
-  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=65d4737b2b44" width="48%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
+  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=798f27da62f5" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
+  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=06efecba3bc6" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
 </p>
 
 </details>
 
-## 🐍 Contributions
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
@@ -46,9 +40,8 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 <summary>Projects I've contributed to</summary>
 
 <p>
-  <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=fc9daca7cacc" width="48%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
-  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=af6668a49b36" width="48%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=42080fd39f54" width="48%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=57ef13a771c6" width="32%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
+  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=bc21f855982e" width="32%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
 </p>
 
 <!-- contributed:start -->
@@ -65,20 +58,20 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 
 ![Public GitHub repository stats](assets/stats.svg)
 
-### 💻 Tech stack
+### Tech stack
 
 <!-- languages:start -->
-![JavaScript](https://img.shields.io/badge/JavaScript-JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Python-3572A5?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-JavaScript-242424?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Python-242424?style=for-the-badge&logo=python&logoColor=white)
 <!-- languages:end -->
 ![PowerShell](assets/badges/powershell.svg)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-242424?style=for-the-badge&logo=markdown&logoColor=white)
+![Git](https://img.shields.io/badge/Git-242424?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-242424?style=for-the-badge&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-242424?style=for-the-badge&logo=windows&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242424?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 🌱 Public projects
+### Public projects
 
 <sub>Non-fork repositories, newest first.</sub>
 
@@ -87,7 +80,7 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 - [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
 <!-- projects:end -->
 
-### 🔨 My recent Pull Requests
+### Recent pull requests
 
 <!-- prs:start -->
 - [Shorten profile and improve contribution snake](https://github.com/xBandaku/xBandaku/pull/12) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
@@ -97,7 +90,7 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 - [fix: restore Store header and discount colors](https://github.com/kuska1/Material-Theme/pull/71) on [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme)
 <!-- prs:end -->
 
-### ⭐ Recent Stars
+### Recent stars
 
 <!-- stars:start -->
 - [brave/brave-browser](https://github.com/brave/brave-browser) — Brave browser for Android, iOS, Linux, macOS, Windows.
