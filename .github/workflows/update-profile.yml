@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - scripts/Update-Profile.ps1
+      - scripts/grow-snake.py
       - .github/workflows/update-profile.yml
       - README.md
 permissions:
@@ -34,6 +35,8 @@ jobs:
             assets/github-snake-dark.svg?palette=github-dark&color_snake=%2356e0cd
         env:
           GITHUB_TOKEN: ${{ github.token }}
+      - name: Make contribution snakes grow
+        run: python3 scripts/grow-snake.py assets/github-snake.svg assets/github-snake-dark.svg
       - name: Commit profile updates
         shell: bash
         run: |

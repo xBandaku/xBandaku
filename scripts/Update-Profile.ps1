@@ -1,7 +1,15 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
-$user = 'xBandaku'
-$headers = @{ Accept = 'application/vnd.github+json'; 'User-Agent' = 'xBandaku-profile'; 'X-GitHub-Api-Version' = '2022-11-28' }
+$user = $env:GITHUB_REPOSITORY_OWNER
+if (!$user) {
+    $origin = git -C $root remote get-url origin 2>$null
+    if ($LASTEXITCODE -ne 0 -or $origin -notmatch '^(?:https?://(?:[^/@]+@)?github\.com/|ssh://(?:git@)?github\.com(?::[0-9]+)?/|git@github\.com:)(?<owner>[a-z0-9-]+)/[^/\s]+/?$') {
+        throw 'Could not detect the GitHub repository owner. Set GITHUB_REPOSITORY_OWNER or configure a GitHub origin remote.'
+    }
+    $user = $Matches.owner
+}
+if ($user -notmatch '^[a-z0-9-]+$') { throw 'Invalid GitHub repository owner.' }
+$headers = @{ Accept = 'application/vnd.github+json'; 'User-Agent' = "$user-profile"; 'X-GitHub-Api-Version' = '2022-11-28' }
 if ($env:GH_TOKEN) { $headers.Authorization = 'Bearer ' + $env:GH_TOKEN }
 function Get-PublicData([string]$path) {
     $data = Invoke-RestMethod -Uri ('https://api.github.com/' + $path) -Headers $headers
@@ -33,9 +41,9 @@ $jobs = @{
         }
         $items
     }
-    stars = Start-ThreadJob -Name 'stars' -ArgumentList $headers -ScriptBlock {
-        param($requestHeaders)
-        $starredRepos = Invoke-RestMethod -Uri 'https://api.github.com/users/xBandaku/starred?per_page=5&sort=created&direction=desc' -Headers $requestHeaders
+    stars = Start-ThreadJob -Name 'stars' -ArgumentList $headers, $user -ScriptBlock {
+        param($requestHeaders, $owner)
+        $starredRepos = Invoke-RestMethod -Uri "https://api.github.com/users/$owner/starred?per_page=5&sort=created&direction=desc" -Headers $requestHeaders
         foreach ($repo in $starredRepos) { $repo }
     }
     extras = @(
@@ -139,7 +147,7 @@ $cards = for ($i = 0; $i -lt 4; $i++) {
     '<text x="' + $x + '" y="53" fill="#f1f6fc" font-size="30" font-weight="700">' + $values[$i] + '</text>' +
     '<text x="' + $x + '" y="82" fill="#91a6bc" font-size="11" letter-spacing="1.2">' + $labels[$i] + '</text>'
 }
-$svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title"><title id="title">Public project statistics for xBandaku, excluding the profile repository</title><rect width="900" height="108" rx="12" fill="#0d1623"/><path d="M225 24v60m220-60v60m220-60v60" stroke="#263a4e"/><g font-family="Segoe UI,Arial,sans-serif">' + ($cards -join '') + '</g></svg>'
+$svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title"><title id="title">Public project statistics for ' + $user + ', excluding the profile repository</title><rect width="900" height="108" rx="12" fill="#0d1623"/><path d="M225 24v60m220-60v60m220-60v60" stroke="#263a4e"/><g font-family="Segoe UI,Arial,sans-serif">' + ($cards -join '') + '</g></svg>'
 
 # Update locally hosted featured cards from the same public repository data.
 $featured = @{
