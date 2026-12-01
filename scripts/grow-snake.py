@@ -3,7 +3,6 @@
 import re
 import sys
 import xml.etree.ElementTree as ET
-from collections import defaultdict
 from pathlib import Path
 
 
@@ -12,7 +11,7 @@ ROUTE_MARKER = "/* Non-crossing contribution snake */"
 GRID_STEP = 16
 DOT_OFFSET = 2
 FRAME_MS = 100
-MAX_SEGMENTS = 12
+MAX_SEGMENTS = 24
 ET.register_namespace("", SVG_NS)
 
 
@@ -32,11 +31,9 @@ def update_snake(path):
     classes = dict(re.findall(
         r"\.c\.(c[0-9a-z]+)\s*\{\s*fill:\s*var\(--(c[1-4])\)", style.text,
     ))
-    progress_colors = dict(re.findall(
-        r"\.u\.(u\d+)\s*\{\s*fill:\s*var\(--(c[1-4])\)", style.text,
-    ))
     grid = {}
     food = {}
+    progress = []
     for rect in root.findall(f"{{{SVG_NS}}}rect"):
         names = rect.get("class", "").split()
         if names and names[0] == "c":
@@ -45,6 +42,9 @@ def update_snake(path):
             if len(names) > 1:
                 food[position] = classes[names[1]]
         elif names and names[0] == "s":
+            root.remove(rect)
+        elif names and names[0] == "u":
+            progress.append(rect)
             root.remove(rect)
 
     if not grid:
@@ -87,7 +87,6 @@ def update_snake(path):
         ".snake-segment{fill:var(--cs);shape-rendering:geometricPrecision}",
     ]
     meals = []
-    meals_by_color = defaultdict(list)
     for frame, point in enumerate(route):
         if point not in food:
             continue
@@ -98,25 +97,25 @@ def update_snake(path):
         grid[point].set("style", f"animation:{name} {duration}ms step-end infinite")
         grid[point].set("class", "c")
         meals.append(frame)
-        meals_by_color[color].append(frame)
 
-    for rect in root.findall(f"{{{SVG_NS}}}rect"):
-        names = rect.get("class", "").split()
-        if not names or names[0] != "u":
-            continue
-        color = progress_colors[names[1]]
-        frames = meals_by_color[color]
-        if not frames:
-            root.remove(rect)
-            continue
-        keys = ["0%{transform:scaleX(0)}"]
-        for count, frame in enumerate(frames, 1):
-            keys.append(f"{percent(frame)}{{transform:scaleX({count / len(frames):.8f})}}")
-        keys.append("100%{transform:scaleX(1)}")
-        name = names[1]
-        rules.append(f"@keyframes {name}{{{''.join(keys)}}}")
-        rect.set("style", f"fill:var(--{color});transform-origin:{rect.get('x')}px 0;"
-                          f"animation:{name} {duration}ms step-end infinite")
+    if progress and meals:
+        start = min(float(rect.get("x")) for rect in progress)
+        finish = max(float(rect.get("x")) + float(rect.get("width")) for rect in progress)
+        # Reveal each square's color at the next position in a single bar.
+        edges = [round(start + (finish - start) * i / len(meals), 6) for i in range(len(meals) + 1)]
+        for index, frame in enumerate(meals):
+            color = food[route[frame]]
+            ET.SubElement(root, f"{{{SVG_NS}}}rect", {
+                "class": "snake-progress",
+                "x": f"{edges[index]:.6f}",
+                "y": progress[0].get("y"),
+                "width": f"{edges[index + 1] - edges[index]:.6f}",
+                "height": progress[0].get("height"),
+                "shape-rendering": "crispEdges",
+                "style": f"fill:var(--{color});animation:snake-meal-{frame} {duration}ms step-end infinite",
+            })
+            rules.append(f"@keyframes snake-meal-{frame}{{0%{{opacity:0}}"
+                         f"{percent(frame)},100%{{opacity:1}}}}")
 
     for index in reversed(range(min(MAX_SEGMENTS, len(meals) + 1))):
         size = max(10, 14 - index)

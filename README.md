@@ -8,14 +8,9 @@
   <a href="https://github.com/xBandaku?tab=repositories"><img src="assets/badges/github.svg" alt="GitHub: xBandaku" /></a>
 </p>
 
-### 💫 About me
+I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 
-- 🖥️ I build Windows desktop tools, live wallpaper HUDs, and customization projects.
-- 🛠️ I make game mods and plugins that simplify everyday tasks.
-- 💬 Have a bug report or an idea? Open an issue in the relevant project.
-
-<details open>
-<summary><h2>📘 Featured projects</h2></summary>
+## 📘 Featured projects
 
 <p>
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=d178753a2858" width="48%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
@@ -29,27 +24,32 @@
 
 [Install HideOwnStreamPreview](https://github.com/xBandaku/HideOwnStreamPreview#installation)
 
-### Girl Life mods (18+)
+<details>
+<summary>Girl Life mods (18+)</summary>
 
 <p>
   <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=fa1e701c40a4" width="48%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
   <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=65d4737b2b44" width="48%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
 </p>
 
-[Browse all my repositories →](https://github.com/xBandaku?tab=repositories)
-
 </details>
 
-<details open>
-<summary><h2>📕 Projects I've contributed to</h2></summary>
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
+  <img alt="Snake animation of xBandaku's GitHub contributions" src="assets/github-snake.svg" />
+</picture>
+
+<details>
+<summary>Projects I've contributed to</summary>
 
 <p>
   <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=fc9daca7cacc" width="48%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
   <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=af6668a49b36" width="48%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
   <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=42080fd39f54" width="48%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
-
-<sub>Repositories where I’ve had public pull requests merged.</sub>
 
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
@@ -59,6 +59,11 @@
 <!-- contributed:end -->
 
 </details>
+
+<details>
+<summary>GitHub stats, tech stack, and recent activity</summary>
+
+![Public GitHub repository stats](assets/stats.svg)
 
 ### 💻 Tech stack
 
@@ -72,24 +77,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-<details open>
-<summary><h2>📊 Stats and contributions</h2></summary>
-
-![Public GitHub repository stats](assets/stats.svg)
-
-### 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-  <img alt="Snake animation of xBandaku's GitHub contributions" src="assets/github-snake.svg" />
-</picture>
-
-</details>
-
-<details>
-<summary><h2>⚡ Recent GitHub activity</h2></summary>
 
 ### 🌱 Public projects
 
@@ -120,10 +107,8 @@
 - [madmaxgrey/AchievementManager](https://github.com/madmaxgrey/AchievementManager) — Achievement Manager for Steam 
 <!-- stars:end -->
 
-</details>
-
----
-
 <sub>Stats and activity refresh daily from public GitHub data.</sub>
 
 <sub>Profile section inspiration: [Z3phyr1s](https://github.com/Z3phyr1s/Z3phyr1s) and [DenverCoder1](https://github.com/DenverCoder1/DenverCoder1). Contribution animation powered by [Platane/snk](https://github.com/Platane/snk).</sub>
+
+</details>
