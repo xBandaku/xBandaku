@@ -83,11 +83,11 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Use monochrome profile artwork and a three-card featured row](https://github.com/xBandaku/xBandaku/pull/13) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Shorten profile and improve contribution snake](https://github.com/xBandaku/xBandaku/pull/12) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Prevent contribution snake from crossing itself](https://github.com/xBandaku/xBandaku/pull/11) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Grow contribution snake and detect profile owner](https://github.com/xBandaku/xBandaku/pull/10) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Improve profile layout and refresh reliability](https://github.com/xBandaku/xBandaku/pull/9) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [fix: restore Store header and discount colors](https://github.com/kuska1/Material-Theme/pull/71) on [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme)
 <!-- prs:end -->
 
 ### Recent stars
