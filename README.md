@@ -92,11 +92,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Move tech stack above featured projects](https://github.com/xBandaku/xBandaku/pull/14) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Use monochrome profile artwork and a three-card featured row](https://github.com/xBandaku/xBandaku/pull/13) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Shorten profile and improve contribution snake](https://github.com/xBandaku/xBandaku/pull/12) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Prevent contribution snake from crossing itself](https://github.com/xBandaku/xBandaku/pull/11) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Grow contribution snake and detect profile owner](https://github.com/xBandaku/xBandaku/pull/10) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Improve profile layout and refresh reliability](https://github.com/xBandaku/xBandaku/pull/9) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 <!-- prs:end -->
 
 ### Recent stars
