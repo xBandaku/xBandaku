@@ -1,5 +1,3 @@
-<h1 align="center">Hey, I'm xPandaku</h1>
-
 <p align="center">
   <img src="assets/banner.svg" alt="xPandaku. I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins." />
 </p>
