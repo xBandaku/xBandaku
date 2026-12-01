@@ -137,11 +137,11 @@ $readme = [regex]::Replace($readme, $languagePattern, [System.Text.RegularExpres
 $values = @($repos.Count, $starCount, $original.Count, $languages.Count)
 $labels = @('PUBLIC REPOS', 'REPO STARS', 'ORIGINAL PROJECTS', 'LANGUAGES')
 $cards = for ($i = 0; $i -lt 4; $i++) {
-    $x = 28 + 220 * $i
+    $x = 112.5 + 225 * $i
     '<text x="' + $x + '" y="53" fill="#f5f5f5" font-size="30" font-weight="700">' + $values[$i] + '</text>' +
     '<text x="' + $x + '" y="82" fill="#b5b5b5" font-size="11" letter-spacing="1.2">' + $labels[$i] + '</text>'
 }
-$svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title"><title id="title">Public project statistics for ' + $user + ', excluding the profile repository</title><rect width="900" height="108" rx="12" fill="#111111"/><path d="M225 24v60m220-60v60m220-60v60" stroke="#3d3d3d"/><g font-family="Segoe UI,Arial,sans-serif">' + ($cards -join '') + '</g></svg>'
+$svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title"><title id="title">Public project statistics for ' + $user + ', excluding the profile repository</title><rect width="900" height="108" rx="12" fill="#111111"/><path d="M225 24v60m225-60v60m225-60v60" stroke="#3d3d3d"/><g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">' + ($cards -join '') + '</g></svg>'
 
 # Update locally hosted featured cards from the same public repository data.
 $featured = @{
@@ -169,14 +169,13 @@ foreach ($name in $featured.Keys) {
     }
     $licenseName = [Net.WebUtility]::HtmlEncode($licenseName)
     $licenseWidth = [Math]::Min(128, [Math]::Max(60, ($licenseName.Length * 5.4) + 16))
-    $licenseX = 408 - $licenseWidth
-    $licenseTextX = $licenseX + 8
-    $licenseBadge = '<g id="license-badge"><rect x="' + $licenseX + '" y="18" width="' + $licenseWidth + '" height="18" rx="6" fill="#242424" stroke="#3d3d3d"/>' +
-        '<text x="' + $licenseTextX + '" y="30" fill="#b5b5b5" font-size="9" font-weight="600">' + $licenseName + '</text></g>'
-    $metadata = $licenseBadge + '<g id="repo-metadata"><circle cx="27" cy="141" r="5" fill="#b5b5b5"/>' +
-        '<text x="39" y="145" fill="#b5b5b5" font-size="11">' + $language + '</text>' +
-        '<text x="180" y="145" fill="#b5b5b5" font-size="11">★ ' + [int]$repo.stargazers_count + ' stars</text>' +
-        '<text x="295" y="145" fill="#b5b5b5" font-size="11">⑂ ' + [int]$repo.forks_count + ' forks</text></g>'
+    $licenseX = 352 - ($licenseWidth / 2)
+    $licenseBadge = '<g id="license-badge"><rect x="' + $licenseX + '" y="132" width="' + $licenseWidth + '" height="18" rx="6" fill="#242424" stroke="#3d3d3d"/>' +
+        '<text x="352" y="144" fill="#b5b5b5" font-size="9" font-weight="600">' + $licenseName + '</text></g>'
+    $metadata = $licenseBadge + '<g id="repo-metadata">' +
+        '<text x="64" y="145" fill="#b5b5b5" font-size="11">' + $language + '</text>' +
+        '<text x="147" y="145" fill="#b5b5b5" font-size="11">★ ' + [int]$repo.stargazers_count + ' stars</text>' +
+        '<text x="230" y="145" fill="#b5b5b5" font-size="11">⑂ ' + [int]$repo.forks_count + ' forks</text></g>'
     $cardPath = Join-Path $root ('assets/projects/' + $featured[$name] + '.svg')
     $card = [IO.File]::ReadAllText($cardPath)
     $card = [regex]::Replace($card, 'height="(?:166|194)" viewBox="0 0 430 (?:166|194)"', 'height="166" viewBox="0 0 430 166"')

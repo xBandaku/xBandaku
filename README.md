@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm xPandaku</h1>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="xPandaku — Windows tools, mods, and desktop customization" />
+  <img src="assets/banner.svg" alt="xPandaku. I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins." />
 </p>
 
 <p align="center">
@@ -9,8 +9,6 @@
   <a href="https://www.youtube.com/@iPandaku"><img src="assets/badges/youtube.svg" alt="YouTube: @iPandaku" /></a>
   <a href="https://github.com/xBandaku?tab=repositories"><img src="assets/badges/github.svg" alt="GitHub: xBandaku" /></a>
 </p>
-
-<p align="center">I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.</p>
 
 <p align="center">
 <!-- languages:start -->
@@ -31,17 +29,17 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=a1c93c471290" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
-  <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=7bbba449e914" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=78ffb985d450" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=d09ef7a57d66" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
+  <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=3ee8520e24df" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=aa239a9262bc" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
 <summary>Girl Life mods (18+)</summary>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=798f27da62f5" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
-  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=06efecba3bc6" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
+  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=a4cf88293a08" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
+  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=72d0f440d665" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
 </p>
 
 </details>
@@ -50,8 +48,8 @@
 <summary>Projects I've contributed to</summary>
 
 <p align="center">
-  <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=57ef13a771c6" width="32%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
-  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=bc21f855982e" width="32%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
+  <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=5d11ddd58f36" width="32%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
+  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=49107451c61b" width="32%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
 </p>
 
 <!-- contributed:start -->
