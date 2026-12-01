@@ -10,6 +10,17 @@
 
 I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 
+<!-- languages:start -->
+![JavaScript](https://img.shields.io/badge/JavaScript-JavaScript-242424?style=for-the-badge&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Python-242424?style=for-the-badge&logo=python&logoColor=white)
+<!-- languages:end -->
+![PowerShell](assets/badges/powershell.svg)
+![Markdown](https://img.shields.io/badge/Markdown-242424?style=for-the-badge&logo=markdown&logoColor=white)
+![Git](https://img.shields.io/badge/Git-242424?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-242424?style=for-the-badge&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-242424?style=for-the-badge&logo=windows&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242424?style=for-the-badge&logo=githubactions&logoColor=white)
+
 ## Featured projects
 
 <p>
@@ -54,22 +65,9 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 </details>
 
 <details>
-<summary>GitHub stats, tech stack, and recent activity</summary>
+<summary>GitHub stats and recent activity</summary>
 
 ![Public GitHub repository stats](assets/stats.svg)
-
-### Tech stack
-
-<!-- languages:start -->
-![JavaScript](https://img.shields.io/badge/JavaScript-JavaScript-242424?style=for-the-badge&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Python-242424?style=for-the-badge&logo=python&logoColor=white)
-<!-- languages:end -->
-![PowerShell](assets/badges/powershell.svg)
-![Markdown](https://img.shields.io/badge/Markdown-242424?style=for-the-badge&logo=markdown&logoColor=white)
-![Git](https://img.shields.io/badge/Git-242424?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-242424?style=for-the-badge&logo=github&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-242424?style=for-the-badge&logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242424?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### Public projects
 
