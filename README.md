@@ -80,11 +80,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Center profile artwork and move intro into banner](https://github.com/xBandaku/xBandaku/pull/17) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Move profile details above the contribution snake](https://github.com/xBandaku/xBandaku/pull/16) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Center profile content and generated badges](https://github.com/xBandaku/xBandaku/pull/15) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Move tech stack above featured projects](https://github.com/xBandaku/xBandaku/pull/14) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Use monochrome profile artwork and a three-card featured row](https://github.com/xBandaku/xBandaku/pull/13) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Shorten profile and improve contribution snake](https://github.com/xBandaku/xBandaku/pull/12) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 <!-- prs:end -->
 
 ### Recent stars
