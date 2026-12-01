@@ -83,11 +83,11 @@ I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Shorten profile and improve contribution snake](https://github.com/xBandaku/xBandaku/pull/12) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Prevent contribution snake from crossing itself](https://github.com/xBandaku/xBandaku/pull/11) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Grow contribution snake and detect profile owner](https://github.com/xBandaku/xBandaku/pull/10) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Improve profile layout and refresh reliability](https://github.com/xBandaku/xBandaku/pull/9) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [fix: restore Store header and discount colors](https://github.com/kuska1/Material-Theme/pull/71) on [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme)
-- [fix\(vaft\): port hidden tab handling fixes from xBandaku/TwitchAdSolutions](https://github.com/Helli24/TwitchAdSolutions/pull/35) on [Helli24/TwitchAdSolutions](https://github.com/Helli24/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
