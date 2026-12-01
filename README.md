@@ -46,16 +46,6 @@
 
 </details>
 
-<h2 align="center">Contributions</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-    <img alt="Snake animation of xBandaku's GitHub contributions" src="assets/github-snake.svg" />
-  </picture>
-</p>
-
 <details>
 <summary>Projects I've contributed to</summary>
 
@@ -114,3 +104,13 @@
 <sub>Profile section inspiration: [Z3phyr1s](https://github.com/Z3phyr1s/Z3phyr1s) and [DenverCoder1](https://github.com/DenverCoder1/DenverCoder1). Contribution animation powered by [Platane/snk](https://github.com/Platane/snk).</sub>
 
 </details>
+
+<h2 align="center">Contributions</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
+    <img alt="Snake animation of xBandaku's GitHub contributions" src="assets/github-snake.svg" />
+  </picture>
+</p>
