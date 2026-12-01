@@ -45,7 +45,7 @@
 
 <p>
   <a href="https://github.com/Deadlineem/Extras_Addon"><img src="assets/projects/extras-addon.svg?v=fc9daca7cacc" width="48%" alt="Deadlineem/Extras_Addon — YimMenu addon tools, with a merged contribution." /></a>
-  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=2a2333550881" width="48%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
+  <a href="https://github.com/Zenix-Al/f95-zone-highlighter"><img src="assets/projects/f95-zone-highlighter.svg?v=af6668a49b36" width="48%" alt="Zenix-Al/f95-zone-highlighter — userscript reliability and security fixes, with merged contributions." /></a>
   <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=42080fd39f54" width="48%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
@@ -54,7 +54,6 @@
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
-- [xBandaku/Material-Theme](https://github.com/xBandaku/Material-Theme) — [Merged PR: CI: run the existing tests on pull requests](https://github.com/xBandaku/Material-Theme/pull/1)
 - [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — [Merged PR: Add a live background-tab harness \(npm run live:background\)](https://github.com/xBandaku/TwitchAdSolutions/pull/78)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
 <!-- contributed:end -->
@@ -64,10 +63,8 @@
 ### 💻 Tech stack
 
 <!-- languages:start -->
-![HTML](https://img.shields.io/badge/HTML-HTML-e34c26?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Python-3572A5?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
 <!-- languages:end -->
 ![PowerShell](assets/badges/powershell.svg)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
@@ -99,8 +96,6 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
-- [xBandaku/HUD-Live-OLED](https://github.com/xBandaku/HUD-Live-OLED) — Windows live wallpaper HUD with system telemetry, audio visualization, themes, named profiles, and per-monitor OLED care.
-- [xBandaku/HideOwnStreamPreview](https://github.com/xBandaku/HideOwnStreamPreview) — Equicord userplugin that hides your own floating screen-share preview without stopping your broadcast.
 - [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
 - [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
 <!-- projects:end -->
@@ -108,11 +103,11 @@
 ### 🔨 My recent Pull Requests
 
 <!-- prs:start -->
+- [Improve profile layout and refresh reliability](https://github.com/xBandaku/xBandaku/pull/9) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
+- [fix: restore Store header and discount colors](https://github.com/kuska1/Material-Theme/pull/71) on [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme)
 - [fix\(vaft\): port hidden tab handling fixes from xBandaku/TwitchAdSolutions](https://github.com/Helli24/TwitchAdSolutions/pull/35) on [Helli24/TwitchAdSolutions](https://github.com/Helli24/TwitchAdSolutions)
 - [Add a live background-tab harness \(npm run live:background\)](https://github.com/xBandaku/TwitchAdSolutions/pull/78) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [Skip the vaft post-break wedge check on hidden pages \(vaft 68.5.49\)](https://github.com/xBandaku/TwitchAdSolutions/pull/77) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Defer vaft player reloads while the page is hidden \(\#74, vaft 68.5.48\)](https://github.com/xBandaku/TwitchAdSolutions/pull/76) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Keep background playback alive across vaft reloads \(\#74\)](https://github.com/xBandaku/TwitchAdSolutions/pull/75) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### ⭐ Recent Stars
