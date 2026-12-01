@@ -35,7 +35,7 @@ jobs:
             assets/github-snake-dark.svg?palette=github-dark&color_snake=%2356e0cd
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Make contribution snakes grow
+      - name: Add growth and prevent snake crossings
         run: python3 scripts/grow-snake.py assets/github-snake.svg assets/github-snake-dark.svg
       - name: Commit profile updates
         shell: bash
