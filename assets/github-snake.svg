@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -32 880 192" width="880" height="192"><desc>Generated with https://github.com/Platane/snk</desc><style>
 /* Non-crossing contribution snake */
-:root{--cb:#1b1f230a;--cs:#56e0cd;--ce:#ebedf0;--c0:#ebedf0;--c1:#9be9a8;--c2:#40c463;--c3:#30a14e;--c4:#216e39}
+:root{--cb:#8080800a;--cs:#101010;--ce:#ededed;--c0:#ededed;--c1:#bdbdbd;--c2:#858585;--c3:#575757;--c4:#303030}
 .c{shape-rendering:geometricPrecision;fill:var(--ce);stroke-width:1px;stroke:var(--cb);width:12px;height:12px}
 @keyframes snake-track{0%{transform:translate(0px,-16px)}0.2688172%{transform:translate(0px,0px)}14.24731183%{transform:translate(832px,0px)}14.51612903%{transform:translate(832px,16px)}28.49462366%{transform:translate(0px,16px)}28.76344086%{transform:translate(0px,32px)}42.74193548%{transform:translate(832px,32px)}43.01075269%{transform:translate(832px,48px)}56.98924731%{transform:translate(0px,48px)}57.25806452%{transform:translate(0px,64px)}71.23655914%{transform:translate(832px,64px)}71.50537634%{transform:translate(832px,80px)}85.48387097%{transform:translate(0px,80px)}85.75268817%{transform:translate(0px,96px)}99.7311828%{transform:translate(832px,96px)}100%{transform:translate(832px,96px)}}
 .snake-segment{fill:var(--cs);shape-rendering:geometricPrecision}

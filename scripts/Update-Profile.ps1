@@ -119,11 +119,6 @@ foreach ($key in $sections.Keys) {
 }
 $starCount = ($repos | Measure-Object stargazers_count -Sum).Sum
 $languages = @($original | Where-Object language | Select-Object -ExpandProperty language -Unique | Sort-Object)
-$languageColors = @{
-    'C#' = '178600'; 'C++' = 'f34b7d'; CSS = '663399'; Go = '00ADD8'; HTML = 'e34c26'
-    Java = 'b07219'; JavaScript = 'f1e05a'; Lua = '000080'; PHP = '4F5D95'; Python = '3572A5'
-    Ruby = '701516'; Rust = 'dea584'; Shell = '89e051'; TypeScript = '3178c6'
-}
 $languageLogos = @{
     'C#' = 'csharp'; 'C++' = 'cplusplus'; CSS = 'css3'; Go = 'go'; HTML = 'html5'
     Java = 'openjdk'; JavaScript = 'javascript'; Lua = 'lua'; PHP = 'php'; Python = 'python'
@@ -132,9 +127,8 @@ $languageLogos = @{
 $languageBadges = $languages | ForEach-Object {
     $name = [string]$_
     $slug = [Uri]::EscapeDataString($name)
-    $color = if ($languageColors.ContainsKey($name)) { $languageColors[$name] } else { '64748b' }
     $logo = if ($languageLogos.ContainsKey($name)) { '&logo=' + $languageLogos[$name] + '&logoColor=white' } else { '' }
-    '![{0}](https://img.shields.io/badge/{1}-{1}-{2}?style=for-the-badge{3})' -f ([Net.WebUtility]::HtmlEncode($name)), $slug, $color, $logo
+    '![{0}](https://img.shields.io/badge/{1}-{1}-242424?style=for-the-badge{2})' -f ([Net.WebUtility]::HtmlEncode($name)), $slug, $logo
 }
 $languagePattern = '(?s)<!-- languages:start -->.*?<!-- languages:end -->'
 if (![regex]::IsMatch($readme, $languagePattern)) { throw 'Missing README section: languages' }
@@ -144,10 +138,10 @@ $values = @($repos.Count, $starCount, $original.Count, $languages.Count)
 $labels = @('PUBLIC REPOS', 'REPO STARS', 'ORIGINAL PROJECTS', 'LANGUAGES')
 $cards = for ($i = 0; $i -lt 4; $i++) {
     $x = 28 + 220 * $i
-    '<text x="' + $x + '" y="53" fill="#f1f6fc" font-size="30" font-weight="700">' + $values[$i] + '</text>' +
-    '<text x="' + $x + '" y="82" fill="#91a6bc" font-size="11" letter-spacing="1.2">' + $labels[$i] + '</text>'
+    '<text x="' + $x + '" y="53" fill="#f5f5f5" font-size="30" font-weight="700">' + $values[$i] + '</text>' +
+    '<text x="' + $x + '" y="82" fill="#b5b5b5" font-size="11" letter-spacing="1.2">' + $labels[$i] + '</text>'
 }
-$svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title"><title id="title">Public project statistics for ' + $user + ', excluding the profile repository</title><rect width="900" height="108" rx="12" fill="#0d1623"/><path d="M225 24v60m220-60v60m220-60v60" stroke="#263a4e"/><g font-family="Segoe UI,Arial,sans-serif">' + ($cards -join '') + '</g></svg>'
+$svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="title"><title id="title">Public project statistics for ' + $user + ', excluding the profile repository</title><rect width="900" height="108" rx="12" fill="#111111"/><path d="M225 24v60m220-60v60m220-60v60" stroke="#3d3d3d"/><g font-family="Segoe UI,Arial,sans-serif">' + ($cards -join '') + '</g></svg>'
 
 # Update locally hosted featured cards from the same public repository data.
 $featured = @{
@@ -159,7 +153,6 @@ $featured = @{
     'Zenix-Al/f95-zone-highlighter' = 'f95-zone-highlighter'
     'xBandaku/TwitchAdSolutions' = 'twitchadsolutions'
 }
-$projectLanguageColors = @{ HTML = '#e34c26'; TypeScript = '#3178c6'; JavaScript = '#f1e05a'; Python = '#3572a5'; Lua = '#000080' }
 $projectCards = @{}
 foreach ($name in $featured.Keys) {
     $repo = @($repos + $contributedRepos) | Where-Object full_name -eq $name | Select-Object -First 1
@@ -168,7 +161,6 @@ foreach ($name in $featured.Keys) {
         continue
     }
     $language = if ($repo.language) { [string]$repo.language } else { 'Not specified' }
-    $languageColor = if ($projectLanguageColors.ContainsKey($language)) { $projectLanguageColors[$language] } else { '#91a6bc' }
     $language = [Net.WebUtility]::HtmlEncode($language)
     $licenseName = if ($repo.license -and $repo.license.spdx_id -and $repo.license.spdx_id -ne 'NOASSERTION') {
         [string]$repo.license.spdx_id
@@ -179,12 +171,12 @@ foreach ($name in $featured.Keys) {
     $licenseWidth = [Math]::Min(128, [Math]::Max(60, ($licenseName.Length * 5.4) + 16))
     $licenseX = 408 - $licenseWidth
     $licenseTextX = $licenseX + 8
-    $licenseBadge = '<g id="license-badge"><rect x="' + $licenseX + '" y="18" width="' + $licenseWidth + '" height="18" rx="6" fill="#162435" stroke="#263a4e"/>' +
-        '<text x="' + $licenseTextX + '" y="30" fill="#91a6bc" font-size="9" font-weight="600">' + $licenseName + '</text></g>'
-    $metadata = $licenseBadge + '<g id="repo-metadata"><circle cx="27" cy="141" r="5" fill="' + $languageColor + '"/>' +
-        '<text x="39" y="145" fill="#91a6bc" font-size="11">' + $language + '</text>' +
-        '<text x="180" y="145" fill="#91a6bc" font-size="11">★ ' + [int]$repo.stargazers_count + ' stars</text>' +
-        '<text x="295" y="145" fill="#91a6bc" font-size="11">⑂ ' + [int]$repo.forks_count + ' forks</text></g>'
+    $licenseBadge = '<g id="license-badge"><rect x="' + $licenseX + '" y="18" width="' + $licenseWidth + '" height="18" rx="6" fill="#242424" stroke="#3d3d3d"/>' +
+        '<text x="' + $licenseTextX + '" y="30" fill="#b5b5b5" font-size="9" font-weight="600">' + $licenseName + '</text></g>'
+    $metadata = $licenseBadge + '<g id="repo-metadata"><circle cx="27" cy="141" r="5" fill="#b5b5b5"/>' +
+        '<text x="39" y="145" fill="#b5b5b5" font-size="11">' + $language + '</text>' +
+        '<text x="180" y="145" fill="#b5b5b5" font-size="11">★ ' + [int]$repo.stargazers_count + ' stars</text>' +
+        '<text x="295" y="145" fill="#b5b5b5" font-size="11">⑂ ' + [int]$repo.forks_count + ' forks</text></g>'
     $cardPath = Join-Path $root ('assets/projects/' + $featured[$name] + '.svg')
     $card = [IO.File]::ReadAllText($cardPath)
     $card = [regex]::Replace($card, 'height="(?:166|194)" viewBox="0 0 430 (?:166|194)"', 'height="166" viewBox="0 0 430 166"')
