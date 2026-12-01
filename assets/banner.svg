@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="title desc">
   <title id="title">xPandaku</title>
-  <desc id="desc">Windows tools, mods, and desktop customization. A panda on a dark background with cyan accents.</desc>
+  <desc id="desc">I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a1a1a"/><stop offset="1" stop-color="#090909"/></linearGradient>
     <linearGradient id="accent"><stop stop-color="#f5f5f5"/><stop offset="1" stop-color="#a6a6a6"/></linearGradient>
@@ -17,9 +17,9 @@
     <path d="M-7 17Q0 12 7 17L0 23Z" fill="#242424"/>
     <path d="M0 23v5m-8 0q8 7 16 0" fill="none" stroke="#242424" stroke-width="2.5" stroke-linecap="round"/>
   </g>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="175" y="75" fill="#d9d9d9" font-size="12" letter-spacing="4">BUILD · TWEAK · MAKE IT YOURS</text>
-    <text x="173" y="123" fill="#f5f5f5" font-size="45" font-weight="700">xPandaku<tspan fill="#d9d9d9">.</tspan></text>
-    <text x="176" y="155" fill="#b5b5b5" font-size="16">Windows tools · Mods · Desktop customization</text>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <text x="450" y="75" fill="#d9d9d9" font-size="12" letter-spacing="4">BUILD · TWEAK · MAKE IT YOURS</text>
+    <text x="450" y="123" fill="#f5f5f5" font-size="45" font-weight="700">xPandaku<tspan fill="#d9d9d9">.</tspan></text>
+    <text x="450" y="155" fill="#b5b5b5" font-size="16">I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins.</text>
   </g>
 </svg>
