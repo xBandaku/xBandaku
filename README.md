@@ -78,11 +78,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Remove white accent strips from profile artwork](https://github.com/xBandaku/xBandaku/pull/19) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Remove redundant profile greeting](https://github.com/xBandaku/xBandaku/pull/18) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Center profile artwork and move intro into banner](https://github.com/xBandaku/xBandaku/pull/17) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Move profile details above the contribution snake](https://github.com/xBandaku/xBandaku/pull/16) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Center profile content and generated badges](https://github.com/xBandaku/xBandaku/pull/15) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Move tech stack above featured projects](https://github.com/xBandaku/xBandaku/pull/14) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 <!-- prs:end -->
 
 ### Recent stars
