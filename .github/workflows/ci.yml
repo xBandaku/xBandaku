@@ -40,6 +40,52 @@ jobs:
           }
           if ($failed) { exit 1 }
 
+      - name: Check README images and generated sections
+        shell: pwsh
+        run: |
+          $readme = Get-Content -LiteralPath README.md -Raw
+          $failed = $false
+          $imagePattern = '(?im)!\[[^\]]*\]\((?<path>[^)\s]+)\)|<(?:img|source)\b[^>]*?\b(?:src|srcset)\s*=\s*["''](?<path>[^"'']+)["'']'
+          foreach ($image in [regex]::Matches($readme, $imagePattern)) {
+              foreach ($source in ($image.Groups['path'].Value -split ',\s*')) {
+                  $url = ($source.Trim() -split '\s+')[0]
+                  if ($url -match '^(?:[a-z][a-z0-9+.-]*:|//)') { continue }
+                  $path = [Uri]::UnescapeDataString(($url -split '[?#]', 2)[0])
+                  if (!(Test-Path -LiteralPath $path -PathType Leaf)) {
+                      Write-Output "::error file=README.md::Missing local image $path"
+                      $failed = $true
+                  }
+              }
+          }
+          $expected = @('projects', 'contributed', 'prs', 'stars', 'languages')
+          $markers = [regex]::Matches($readme, '<!--\s*([\w-]+):(start|end)\s*-->')
+          $seen = @{}
+          $open = $null
+          foreach ($marker in $markers) {
+              $name = $marker.Groups[1].Value
+              $kind = $marker.Groups[2].Value
+              if ($kind -ceq 'start' -and !$open -and !$seen.ContainsKey($name) -and $name -cin $expected) {
+                  $open = $name
+                  $seen[$name] = $true
+              } elseif ($kind -ceq 'end' -and $name -ceq $open) {
+                  $open = $null
+              } else {
+                  Write-Output "::error file=README.md::Unexpected generated section marker $($marker.Value)"
+                  $failed = $true
+              }
+          }
+          if ($open) {
+              Write-Output "::error file=README.md::Missing end marker for $open"
+              $failed = $true
+          }
+          foreach ($name in $expected) {
+              if (!$seen.ContainsKey($name)) {
+                  Write-Output "::error file=README.md::Missing start marker for $name"
+                  $failed = $true
+              }
+          }
+          if ($failed) { exit 1 }
+
       - name: Check SVGs are well-formed XML
         shell: pwsh
         run: |

@@ -3,10 +3,6 @@
 ![xPandaku — Windows tools, mods, and desktop customization](assets/banner.svg)
 
 <p align="center">
-  <img src="assets/intro.svg" alt="Building Windows tools, game mods, and desktop customization projects." />
-</p>
-
-<p align="center">
   <a href="https://www.twitch.tv/xkangoku"><img src="assets/badges/twitch.svg" alt="Twitch: xkangoku" /></a>
   <a href="https://www.youtube.com/@iPandaku"><img src="assets/badges/youtube.svg" alt="YouTube: @iPandaku" /></a>
   <a href="https://github.com/xBandaku?tab=repositories"><img src="assets/badges/github.svg" alt="GitHub: xBandaku" /></a>
@@ -16,9 +12,6 @@
 
 - 🖥️ I build Windows desktop tools, live wallpaper HUDs, and customization projects.
 - 🛠️ I make game mods and plugins that simplify everyday tasks.
-- 🐼 Currently working on:
-  - [HUD Live OLED](https://github.com/xBandaku/HUD-Live-OLED) — Windows wallpaper HUD for system telemetry, audio visualization, and per-monitor OLED care.
-  - [HideOwnStreamPreview](https://github.com/xBandaku/HideOwnStreamPreview) — Equicord plugin that hides your own floating stream preview.
 - 💬 Have a bug report or an idea? Open an issue in the relevant project.
 
 <details open>
@@ -26,24 +19,22 @@
 
 <p>
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=d178753a2858" width="48%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
+</p>
+
+[Download HUD Live OLED](https://github.com/xBandaku/HUD-Live-OLED/releases/latest) · [Build and release instructions](https://github.com/xBandaku/HUD-Live-OLED#release-packages)
+
+<p>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=374493d0b405" width="48%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
 </p>
+
+[Install HideOwnStreamPreview](https://github.com/xBandaku/HideOwnStreamPreview#installation)
+
+### Girl Life mods (18+)
 
 <p>
   <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=fa1e701c40a4" width="48%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
   <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=65d4737b2b44" width="48%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
 </p>
-
-<p><sub><a href="https://github.com/xBandaku/HUD-Live-OLED/releases/latest">Download HUD Live OLED</a> · <a href="https://github.com/xBandaku/HUD-Live-OLED#release-packages">Build and release instructions</a> · <a href="https://github.com/xBandaku/HideOwnStreamPreview#installation">Install HideOwnStreamPreview</a></sub></p>
-
-<sub>Public, non-fork repositories are listed automatically, newest first.</sub>
-
-<!-- featured:start -->
-- [xBandaku/HUD-Live-OLED](https://github.com/xBandaku/HUD-Live-OLED) — Windows live wallpaper HUD with system telemetry, audio visualization, themes, named profiles, and per-monitor OLED care.
-- [xBandaku/HideOwnStreamPreview](https://github.com/xBandaku/HideOwnStreamPreview) — Equicord userplugin that hides your own floating screen-share preview without stopping your broadcast.
-- [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
-- [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
-<!-- featured:end -->
 
 [Browse all my repositories →](https://github.com/xBandaku?tab=repositories)
 
@@ -58,7 +49,7 @@
   <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=42080fd39f54" width="48%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
-<sub>Repositories with your merged public pull requests are listed automatically.</sub>
+<sub>Repositories where I’ve had public pull requests merged.</sub>
 
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
@@ -103,7 +94,9 @@
 <details>
 <summary><h2>⚡ Recent GitHub activity</h2></summary>
 
-### 🌱 My latest projects
+### 🌱 Public projects
+
+<sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
 - [xBandaku/HUD-Live-OLED](https://github.com/xBandaku/HUD-Live-OLED) — Windows live wallpaper HUD with system telemetry, audio visualization, themes, named profiles, and per-monitor OLED care.
@@ -133,12 +126,6 @@
 <!-- stars:end -->
 
 </details>
-
-### 📫 Find me
-
-- Twitch: [xkangoku](https://www.twitch.tv/xkangoku)
-- YouTube: [@iPandaku](https://www.youtube.com/@iPandaku)
-- Bugs and ideas: open an issue in the relevant project.
 
 ---
 

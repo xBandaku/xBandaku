@@ -39,13 +39,13 @@ $jobs = @{
         foreach ($repo in $starredRepos) { $repo }
     }
     extras = @(
-        Start-ThreadJob -Name 'extras-addon' -ArgumentList $headers -ScriptBlock {
+        Start-ThreadJob -Name 'Deadlineem/Extras_Addon' -ArgumentList $headers -ScriptBlock {
             param($requestHeaders)
-            Invoke-RestMethod -Uri 'https://api.github.com/repos/Deadlineem/Extras_Addon' -Headers $requestHeaders
+            Invoke-RestMethod -Uri 'https://api.github.com/repos/Deadlineem/Extras_Addon' -Headers $requestHeaders -ErrorAction Stop
         }
-        Start-ThreadJob -Name 'f95-zone-highlighter' -ArgumentList $headers -ScriptBlock {
+        Start-ThreadJob -Name 'Zenix-Al/f95-zone-highlighter' -ArgumentList $headers -ScriptBlock {
             param($requestHeaders)
-            Invoke-RestMethod -Uri 'https://api.github.com/repos/Zenix-Al/f95-zone-highlighter' -Headers $requestHeaders
+            Invoke-RestMethod -Uri 'https://api.github.com/repos/Zenix-Al/f95-zone-highlighter' -Headers $requestHeaders -ErrorAction Stop
         }
     )
 }
@@ -60,7 +60,7 @@ try {
 
     $requestJobs = @($jobs.pulls, $jobs.contributions, $jobs.stars) + @($jobs.extras)
     Wait-Job -Job $requestJobs | Out-Null
-    foreach ($job in $requestJobs) {
+    foreach ($job in @($jobs.pulls, $jobs.contributions, $jobs.stars)) {
         if ($job.State -ne 'Completed') {
             throw "Failed to fetch $($job.Name) data: $($job.JobStateInfo.Reason)"
         }
@@ -68,14 +68,19 @@ try {
     $pulls = Receive-Job -Job $jobs.pulls
     $mergedPulls = @(Receive-Job -Job $jobs.contributions)
     $stars = @(Receive-Job -Job $jobs.stars)
-    $contributedRepos = @($jobs.extras | ForEach-Object { Receive-Job -Job $_ })
+    $contributedRepos = @(foreach ($job in $jobs.extras) {
+        try {
+            Receive-Job -Job $job -ErrorAction Stop
+        } catch {
+            Write-Warning "Could not fetch $($job.Name). Keeping its existing card. $($_.Exception.Message)"
+        }
+    })
 }
 finally {
     $requestJobs = @($jobs.pulls, $jobs.contributions, $jobs.stars) + @($jobs.extras)
     Remove-Job -Job $requestJobs -Force
 }
-$latest = @($repos | Where-Object { !$_.fork } | Sort-Object created_at -Descending | Select-Object -First 5)
-$featuredRepos = @($repos | Where-Object { !$_.fork } | Sort-Object created_at -Descending)
+$original = @($repos | Where-Object { !$_.fork } | Sort-Object created_at -Descending)
 $contributionLines = $mergedPulls |
     Group-Object repository_url |
     ForEach-Object {
@@ -88,8 +93,7 @@ $contributionLines = $mergedPulls |
         }
     }
 $sections = @{
-    projects = ($latest | ForEach-Object { Repo-Line $_ }) -join "`n"
-    featured = ($featuredRepos | ForEach-Object { Repo-Line $_ }) -join "`n"
+    projects = ($original | ForEach-Object { Repo-Line $_ }) -join "`n"
     contributed = $contributionLines -join "`n"
     prs = ($pulls.items | ForEach-Object {
         $repoName = ($_.repository_url -split '/repos/')[1]
@@ -105,7 +109,6 @@ foreach ($key in $sections.Keys) {
     $replacement = "<!-- ${key}:start -->`n" + $sections[$key] + "`n<!-- ${key}:end -->"
     $readme = [regex]::Replace($readme, $pattern, [System.Text.RegularExpressions.MatchEvaluator]{ param($match) $replacement })
 }
-$original = @($repos | Where-Object { !$_.fork })
 $starCount = ($repos | Measure-Object stargazers_count -Sum).Sum
 $languages = @($original | Where-Object language | Select-Object -ExpandProperty language -Unique | Sort-Object)
 $languageColors = @{
@@ -140,19 +143,22 @@ $svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox
 
 # Update locally hosted featured cards from the same public repository data.
 $featured = @{
-    'HUD-Live-OLED' = 'hud-live-oled-stats'
-    'HideOwnStreamPreview' = 'hide-own-stream-preview-stats'
-    'GLSS' = 'glss-stats'
-    'GLQS' = 'glqs-stats'
-    'Extras_Addon' = 'extras-addon'
-    'f95-zone-highlighter' = 'f95-zone-highlighter'
-    'TwitchAdSolutions' = 'twitchadsolutions'
+    'xBandaku/HUD-Live-OLED' = 'hud-live-oled-stats'
+    'xBandaku/HideOwnStreamPreview' = 'hide-own-stream-preview-stats'
+    'xBandaku/GLSS' = 'glss-stats'
+    'xBandaku/GLQS' = 'glqs-stats'
+    'Deadlineem/Extras_Addon' = 'extras-addon'
+    'Zenix-Al/f95-zone-highlighter' = 'f95-zone-highlighter'
+    'xBandaku/TwitchAdSolutions' = 'twitchadsolutions'
 }
 $projectLanguageColors = @{ HTML = '#e34c26'; TypeScript = '#3178c6'; JavaScript = '#f1e05a'; Python = '#3572a5'; Lua = '#000080' }
 $projectCards = @{}
 foreach ($name in $featured.Keys) {
-    $repo = @($repos + $contributedRepos) | Where-Object name -eq $name | Select-Object -First 1
-    if (!$repo) { throw "Featured repository missing from public data: $name" }
+    $repo = @($repos + $contributedRepos) | Where-Object full_name -eq $name | Select-Object -First 1
+    if (!$repo) {
+        Write-Warning "Repository missing from public data. Keeping the existing card for $name."
+        continue
+    }
     $language = if ($repo.language) { [string]$repo.language } else { 'Not specified' }
     $languageColor = if ($projectLanguageColors.ContainsKey($language)) { $projectLanguageColors[$language] } else { '#91a6bc' }
     $language = [Net.WebUtility]::HtmlEncode($language)
@@ -185,6 +191,7 @@ foreach ($name in $featured.Keys) {
 foreach ($name in $featured.Keys) {
     $relativeCard = 'assets/projects/' + $featured[$name] + '.svg'
     $cardPath = Join-Path $root $relativeCard
+    if (!$projectCards.ContainsKey($cardPath)) { continue }
     $bytes = [Text.Encoding]::UTF8.GetBytes($projectCards[$cardPath])
     $digest = [Security.Cryptography.SHA256]::HashData($bytes)
     $version = [Convert]::ToHexString($digest).Substring(0, 12).ToLowerInvariant()
