@@ -53,6 +53,7 @@
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
+- [xBandaku/influx](https://github.com/xBandaku/influx) — [Merged PR: Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2)
 - [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — [Merged PR: Add a live background-tab harness \(npm run live:background\)](https://github.com/xBandaku/TwitchAdSolutions/pull/78)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
 <!-- contributed:end -->
@@ -71,6 +72,7 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
+- [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
 - [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
 <!-- projects:end -->
@@ -78,21 +80,21 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Update Fluxer compatibility and add local chat utilities](https://github.com/imkylecat/influx/pull/4) on [imkylecat/influx](https://github.com/imkylecat/influx)
+- [Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2) on [xBandaku/influx](https://github.com/xBandaku/influx)
+- [Add MessageClickActions and plugin credits](https://github.com/xBandaku/influx/pull/1) on [xBandaku/influx](https://github.com/xBandaku/influx)
 - [Remove white accent strips from profile artwork](https://github.com/xBandaku/xBandaku/pull/19) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [Remove redundant profile greeting](https://github.com/xBandaku/xBandaku/pull/18) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Center profile artwork and move intro into banner](https://github.com/xBandaku/xBandaku/pull/17) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Move profile details above the contribution snake](https://github.com/xBandaku/xBandaku/pull/16) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Center profile content and generated badges](https://github.com/xBandaku/xBandaku/pull/15) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 <!-- prs:end -->
 
 ### Recent stars
 
 <!-- stars:start -->
+- [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [brave/brave-browser](https://github.com/brave/brave-browser) — Brave browser for Android, iOS, Linux, macOS, Windows.
 - [brave/brave-core](https://github.com/brave/brave-core) — Core engine for the Brave browser for mobile and desktop. For issues https://github.com/brave/brave-browser/issues
-- [fxceless/victory-fork](https://github.com/fxceless/victory-fork) — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
-- [Marvisak/VIctory](https://github.com/Marvisak/VIctory) — An attempt at running GTA VI on PC
 - [madmaxgrey/AchievementManager](https://github.com/madmaxgrey/AchievementManager) — Achievement Manager for Steam 
+- [madmaxgrey/BrewHub](https://github.com/madmaxgrey/BrewHub) — Browse and install Millennium themes and plugins from steambrew.app inside Steam, with one click, using Millennium’s own installer.
 <!-- stars:end -->
 
 <sub>Stats and activity refresh daily from public GitHub data.</sub>
