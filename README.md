@@ -90,11 +90,11 @@
 ### Recent stars
 
 <!-- stars:start -->
+- [imkylecat/influx](https://github.com/imkylecat/influx) — A patch-based client mod for Fluxer.
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [brave/brave-browser](https://github.com/brave/brave-browser) — Brave browser for Android, iOS, Linux, macOS, Windows.
 - [brave/brave-core](https://github.com/brave/brave-core) — Core engine for the Brave browser for mobile and desktop. For issues https://github.com/brave/brave-browser/issues
 - [madmaxgrey/AchievementManager](https://github.com/madmaxgrey/AchievementManager) — Achievement Manager for Steam 
-- [madmaxgrey/BrewHub](https://github.com/madmaxgrey/BrewHub) — Browse and install Millennium themes and plugins from steambrew.app inside Steam, with one click, using Millennium’s own installer.
 <!-- stars:end -->
 
 <sub>Stats and activity refresh daily from public GitHub data.</sub>
