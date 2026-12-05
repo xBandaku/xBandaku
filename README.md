@@ -54,7 +54,7 @@
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
 - [xBandaku/influx](https://github.com/xBandaku/influx) — [Merged PR: Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2)
-- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — [Merged PR: Add a live background-tab harness \(npm run live:background\)](https://github.com/xBandaku/TwitchAdSolutions/pull/78)
+- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — [Merged PR: Fix HLS filtering, playback recovery, and diagnostics](https://github.com/xBandaku/TwitchAdSolutions/pull/80)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
 <!-- contributed:end -->
 
@@ -80,11 +80,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Fix HLS filtering, playback recovery, and diagnostics](https://github.com/xBandaku/TwitchAdSolutions/pull/80) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Since you updated your repo ill help](https://github.com/ryanbr/TwitchAdSolutions/pull/333) on [ryanbr/TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions)
 - [Update Fluxer compatibility and add local chat utilities](https://github.com/imkylecat/influx/pull/4) on [imkylecat/influx](https://github.com/imkylecat/influx)
 - [Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2) on [xBandaku/influx](https://github.com/xBandaku/influx)
 - [Add MessageClickActions and plugin credits](https://github.com/xBandaku/influx/pull/1) on [xBandaku/influx](https://github.com/xBandaku/influx)
-- [Remove white accent strips from profile artwork](https://github.com/xBandaku/xBandaku/pull/19) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Remove redundant profile greeting](https://github.com/xBandaku/xBandaku/pull/18) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 <!-- prs:end -->
 
 ### Recent stars
