@@ -29,7 +29,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=cee24c713635" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=8e388365f421" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -54,7 +54,6 @@
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
 - [xBandaku/influx](https://github.com/xBandaku/influx) — [Merged PR: Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2)
-- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — [Merged PR: Fix HLS filtering, playback recovery, and diagnostics](https://github.com/xBandaku/TwitchAdSolutions/pull/80)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
 <!-- contributed:end -->
 
@@ -73,6 +72,7 @@
 
 <!-- projects:start -->
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
+- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking scripts for userscript managers and uBlock Origin. vaft and video-swap-new switch to ad-free backup streams or strip ad segments.
 - [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
 - [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
 <!-- projects:end -->
@@ -80,11 +80,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [Fix HLS filtering, playback recovery, and diagnostics](https://github.com/xBandaku/TwitchAdSolutions/pull/80) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Since you updated your repo ill help](https://github.com/ryanbr/TwitchAdSolutions/pull/333) on [ryanbr/TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions)
-- [Update Fluxer compatibility and add local chat utilities](https://github.com/imkylecat/influx/pull/4) on [imkylecat/influx](https://github.com/imkylecat/influx)
-- [Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2) on [xBandaku/influx](https://github.com/xBandaku/influx)
-- [Add MessageClickActions and plugin credits](https://github.com/xBandaku/influx/pull/1) on [xBandaku/influx](https://github.com/xBandaku/influx)
+- [Trim redundant details and update README](https://github.com/xBandaku/TwitchAdSolutions/pull/87) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Prepare v68.5.52 release and changelog](https://github.com/xBandaku/TwitchAdSolutions/pull/86) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Switch CodeQL to advanced setup and ignore uBlock scriptlets](https://github.com/xBandaku/TwitchAdSolutions/pull/85) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Expose recovery options in the settings panel](https://github.com/xBandaku/TwitchAdSolutions/pull/84) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Harden playlist recovery and prepare v68.5.51](https://github.com/xBandaku/TwitchAdSolutions/pull/83) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
