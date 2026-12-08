@@ -29,7 +29,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=cbbfceaa5bae" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=1ed6f15839f8" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -90,11 +90,11 @@
 ### Recent stars
 
 <!-- stars:start -->
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
 - [imkylecat/influx](https://github.com/imkylecat/influx) — A patch-based client mod for Fluxer.
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [brave/brave-browser](https://github.com/brave/brave-browser) — Brave browser for Android, iOS, Linux, macOS, Windows.
 - [brave/brave-core](https://github.com/brave/brave-core) — Core engine for the Brave browser for mobile and desktop. For issues https://github.com/brave/brave-browser/issues
-- [madmaxgrey/AchievementManager](https://github.com/madmaxgrey/AchievementManager) — Achievement Manager for Steam 
 <!-- stars:end -->
 
 <sub>Stats and activity refresh daily from public GitHub data.</sub>
