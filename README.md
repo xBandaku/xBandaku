@@ -29,7 +29,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=1ed6f15839f8" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=30b72d3e80de" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -80,11 +80,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Note cleared Dependabot PRs in CLAUDE.md](https://github.com/xBandaku/TwitchAdSolutions/pull/94) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Tidy the README and run fewer CI jobs per PR](https://github.com/xBandaku/TwitchAdSolutions/pull/93) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Port signed-out backups, more backup types, live-marker break end and Auto quality fix \(v68.5.54\)](https://github.com/xBandaku/TwitchAdSolutions/pull/92) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Skip frozen-backup reloads while every backup has ads \(\#90\)](https://github.com/xBandaku/TwitchAdSolutions/pull/91) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [Trim redundant details and update README](https://github.com/xBandaku/TwitchAdSolutions/pull/87) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Prepare v68.5.52 release and changelog](https://github.com/xBandaku/TwitchAdSolutions/pull/86) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Switch CodeQL to advanced setup and ignore uBlock scriptlets](https://github.com/xBandaku/TwitchAdSolutions/pull/85) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Expose recovery options in the settings panel](https://github.com/xBandaku/TwitchAdSolutions/pull/84) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Harden playlist recovery and prepare v68.5.51](https://github.com/xBandaku/TwitchAdSolutions/pull/83) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
