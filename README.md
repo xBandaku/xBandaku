@@ -29,15 +29,15 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=9d1dc64ebd07" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=d2f62461dae0" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
 <summary>Girl Life mods (18+)</summary>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=d225ce7301ce" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
-  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=1d2dfcb98c4b" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
+  <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=54e095ff7679" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
+  <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=62e6f393c393" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
 </p>
 
 </details>
@@ -80,19 +80,19 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Add opt-in automatic video fullscreen](https://github.com/pedrosouu/yt-tweaks/pull/64) on [pedrosouu/yt-tweaks](https://github.com/pedrosouu/yt-tweaks)
 - [ci: recover browser installs from missing apt sources and stuck apt-get](https://github.com/xBandaku/TwitchAdSolutions/pull/104) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [vaft 68.5.57: log why a backup media playlist was rejected \(\#90\)](https://github.com/xBandaku/TwitchAdSolutions/pull/103) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [ci: cache Playwright browsers and time-limit the install step](https://github.com/xBandaku/TwitchAdSolutions/pull/102) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [Prepare v68.5.56 release and changelog](https://github.com/xBandaku/TwitchAdSolutions/pull/101) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Port upstream frozen-playback, exact-URL and fake-clock tests](https://github.com/xBandaku/TwitchAdSolutions/pull/100) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
 
 <!-- stars:start -->
+- [pyoid/sunbird-questify-completer](https://github.com/pyoid/sunbird-questify-completer) — Vibecoded Sunbird plugin that auto-completes Discord quests \(video, games, activities\) on desktop and mobile. Use at your own risk.
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you
 - [imkylecat/influx](https://github.com/imkylecat/influx) — A patch-based client mod for Fluxer.
-- [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [brave/brave-browser](https://github.com/brave/brave-browser) — Brave browser for Android, iOS, Linux, macOS, Windows.
 - [brave/brave-core](https://github.com/brave/brave-core) — Core engine for the Brave browser for mobile and desktop. For issues https://github.com/brave/brave-browser/issues
 <!-- stars:end -->
