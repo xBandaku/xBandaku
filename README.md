@@ -29,7 +29,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=db9045381604" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=0e0dcfe1d1d9" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -71,6 +71,7 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
+- [xBandaku/sunbird-better-folders](https://github.com/xBandaku/sunbird-better-folders) — Equicord&\#39;s Better Folders for Sunbird on Discord Phoenix: open folders in a second sidebar \(unofficial\)
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking scripts for userscript managers and uBlock Origin. vaft and video-swap-new switch to ad-free backup streams or strip ad segments.
 - [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
@@ -80,11 +81,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [Add opt-in automatic video fullscreen](https://github.com/pedrosouu/yt-tweaks/pull/64) on [pedrosouu/yt-tweaks](https://github.com/pedrosouu/yt-tweaks)
-- [ci: recover browser installs from missing apt sources and stuck apt-get](https://github.com/xBandaku/TwitchAdSolutions/pull/104) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [vaft 68.5.57: log why a backup media playlist was rejected \(\#90\)](https://github.com/xBandaku/TwitchAdSolutions/pull/103) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [ci: cache Playwright browsers and time-limit the install step](https://github.com/xBandaku/TwitchAdSolutions/pull/102) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Prepare v68.5.56 release and changelog](https://github.com/xBandaku/TwitchAdSolutions/pull/101) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Add AGENTS.md](https://github.com/xBandaku/xBandaku/pull/20) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
+- [Rewrite AGENTS.md around wiring and per-server config](https://github.com/xBandaku/outpost-modbot/pull/1) on [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot)
+- [Add AGENTS.md](https://github.com/xBandaku/GLSS/pull/8) on [xBandaku/GLSS](https://github.com/xBandaku/GLSS)
+- [Expand AGENTS.md with source layout and QSP traps](https://github.com/xBandaku/GLQS/pull/6) on [xBandaku/GLQS](https://github.com/xBandaku/GLQS)
+- [Add AGENTS.md](https://github.com/xBandaku/TwitchAdSolutions/pull/105) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
