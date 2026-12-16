@@ -31,7 +31,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=0e0dcfe1d1d9" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=7b5a3d2dee5e" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -86,11 +86,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [inject: give Pandacord its own icon](https://github.com/xBandaku/pandacord/pull/19) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
-- [repo: remove files nothing uses](https://github.com/xBandaku/pandacord/pull/18) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
-- [client-side-block: hide older messages too](https://github.com/xBandaku/pandacord-plugins/pull/7) on [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins)
-- [runtime: update rquickjs to 0.15](https://github.com/xBandaku/pandacord/pull/17) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
-- [runtime, inject: remove the prerelease channel](https://github.com/xBandaku/pandacord/pull/16) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [sigs: show plugin buttons in the GIF picker on Windows](https://github.com/xBandaku/pandacord/pull/22) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [Fix commands that ignored the text typed after them](https://github.com/xBandaku/pandacord-plugins/pull/9) on [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins)
+- [desktop: fix the crash when choosing a plugin&\#39;s slash command](https://github.com/xBandaku/pandacord/pull/21) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [desktop: draw account-row buttons in Discord&\#39;s node tree](https://github.com/xBandaku/pandacord/pull/20) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [add 28 compiled plugins from Sunbird](https://github.com/xBandaku/pandacord-plugins/pull/8) on [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins)
 <!-- prs:end -->
 
 ### Recent stars
