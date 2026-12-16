@@ -10,8 +10,10 @@
 
 <p align="center">
 <!-- languages:start -->
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-HTML-242424?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-JavaScript-242424?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" />
   <img alt="Python" src="https://img.shields.io/badge/Python-Python-242424?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-Rust-242424?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
 <!-- languages:end -->
 </p>
 
@@ -71,6 +73,9 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
+- [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Pandacord runtime and launcher builds. Source: https://github.com/xBandaku/pandacord \(EUPL-1.2\)
+- [xBandaku/pandacord](https://github.com/xBandaku/pandacord) — Pandacord: a launcher, plugin runtime and theme browser for Discord Phoenix
+- [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins) — Plugins for Pandacord, a runtime for Discord Phoenix
 - [xBandaku/sunbird-better-folders](https://github.com/xBandaku/sunbird-better-folders) — Equicord&\#39;s Better Folders for Sunbird on Discord Phoenix: open folders in a second sidebar \(unofficial\)
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking scripts for userscript managers and uBlock Origin. vaft and video-swap-new switch to ad-free backup streams or strip ad segments.
@@ -81,11 +86,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [Add AGENTS.md](https://github.com/xBandaku/xBandaku/pull/20) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Rewrite AGENTS.md around wiring and per-server config](https://github.com/xBandaku/outpost-modbot/pull/1) on [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot)
-- [Add AGENTS.md](https://github.com/xBandaku/GLSS/pull/8) on [xBandaku/GLSS](https://github.com/xBandaku/GLSS)
-- [Expand AGENTS.md with source layout and QSP traps](https://github.com/xBandaku/GLQS/pull/6) on [xBandaku/GLQS](https://github.com/xBandaku/GLQS)
-- [Add AGENTS.md](https://github.com/xBandaku/TwitchAdSolutions/pull/105) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [inject: give Pandacord its own icon](https://github.com/xBandaku/pandacord/pull/19) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [repo: remove files nothing uses](https://github.com/xBandaku/pandacord/pull/18) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [client-side-block: hide older messages too](https://github.com/xBandaku/pandacord-plugins/pull/7) on [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins)
+- [runtime: update rquickjs to 0.15](https://github.com/xBandaku/pandacord/pull/17) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [runtime, inject: remove the prerelease channel](https://github.com/xBandaku/pandacord/pull/16) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
 <!-- prs:end -->
 
 ### Recent stars
