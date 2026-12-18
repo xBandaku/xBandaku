@@ -13,7 +13,6 @@
   <img alt="HTML" src="https://img.shields.io/badge/HTML-HTML-242424?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-JavaScript-242424?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" />
   <img alt="Python" src="https://img.shields.io/badge/Python-Python-242424?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-Rust-242424?style=for-the-badge&amp;logo=rust&amp;logoColor=white" />
 <!-- languages:end -->
 </p>
 
@@ -31,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=61059ea176fd" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=f8650a3ead28" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -55,7 +54,8 @@
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
-- [xBandaku/influx](https://github.com/xBandaku/influx) — [Merged PR: Fix message action eligibility and cached deletion restore](https://github.com/xBandaku/influx/pull/2)
+- [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord) — [Merged PR: updater: get the latest Pandacord when checking for a new Discord](https://github.com/Pandaquilotl/pandacord/pull/40)
+- [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins) — [Merged PR: catalog: combine send-timestamps and better-time-mention as better-timestamps](https://github.com/Pandaquilotl/pandacord-plugins/pull/14)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
 <!-- contributed:end -->
 
@@ -73,10 +73,7 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
-- [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Pandacord runtime and launcher builds. Source: https://github.com/xBandaku/pandacord \(EUPL-1.2\)
-- [xBandaku/pandacord](https://github.com/xBandaku/pandacord) — Pandacord: a launcher, plugin runtime and theme browser for Discord Phoenix
-- [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins) — Plugins for Pandacord, a runtime for Discord Phoenix
-- [xBandaku/sunbird-better-folders](https://github.com/xBandaku/sunbird-better-folders) — Equicord&\#39;s Better Folders for Sunbird on Discord Phoenix: open folders in a second sidebar \(unofficial\)
+- [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Frozen old Pandacord update site, kept so older installs can move to Pandaquilotl/pandacord-runtime. Source: https://github.com/Pandaquilotl/pandacord
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking scripts for userscript managers and uBlock Origin. vaft and video-swap-new switch to ad-free backup streams or strip ad segments.
 - [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
@@ -86,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [port more Sunbird plugins](https://github.com/xBandaku/pandacord/pull/24) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
-- [Plugin sounds in the SDK and runtime, and Questify 0.3.0](https://github.com/xBandaku/pandacord/pull/23) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
-- [Fix commands that ignored the text typed after them](https://github.com/xBandaku/pandacord-plugins/pull/9) on [xBandaku/pandacord-plugins](https://github.com/xBandaku/pandacord-plugins)
-- [sigs: show plugin buttons in the GIF picker on Windows](https://github.com/xBandaku/pandacord/pull/22) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
-- [desktop: fix the crash when choosing a plugin&\#39;s slash command](https://github.com/xBandaku/pandacord/pull/21) on [xBandaku/pandacord](https://github.com/xBandaku/pandacord)
+- [updater: get the latest Pandacord when checking for a new Discord](https://github.com/Pandaquilotl/pandacord/pull/40) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [catalog: combine send-timestamps and better-time-mention as better-timestamps](https://github.com/Pandaquilotl/pandacord-plugins/pull/14) on [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins)
+- [catalog: remove collapsible-ui and message-click-actions](https://github.com/Pandaquilotl/pandacord-plugins/pull/13) on [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins)
+- [ci: assign new issues to the maintainer](https://github.com/Pandaquilotl/pandacord/pull/39) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [site: redesign the homepage with a light and dark theme](https://github.com/Pandaquilotl/pandacord/pull/38) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 <!-- prs:end -->
 
 ### Recent stars
