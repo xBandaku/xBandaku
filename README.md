@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=f8650a3ead28" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=f694817f8ec2" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -54,8 +54,8 @@
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
-- [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord) — [Merged PR: updater: get the latest Pandacord when checking for a new Discord](https://github.com/Pandaquilotl/pandacord/pull/40)
-- [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins) — [Merged PR: catalog: combine send-timestamps and better-time-mention as better-timestamps](https://github.com/Pandaquilotl/pandacord-plugins/pull/14)
+- [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord) — [Merged PR: plugin-pack: check inline world interface compatibility](https://github.com/Pandaquilotl/pandacord/pull/48)
+- [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins) — [Merged PR: better-timestamps: correct daylight-saving rollover and UTC offset parsing](https://github.com/Pandaquilotl/pandacord-plugins/pull/15)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
 <!-- contributed:end -->
 
@@ -83,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [updater: get the latest Pandacord when checking for a new Discord](https://github.com/Pandaquilotl/pandacord/pull/40) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [catalog: combine send-timestamps and better-time-mention as better-timestamps](https://github.com/Pandaquilotl/pandacord-plugins/pull/14) on [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins)
-- [catalog: remove collapsible-ui and message-click-actions](https://github.com/Pandaquilotl/pandacord-plugins/pull/13) on [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins)
-- [ci: assign new issues to the maintainer](https://github.com/Pandaquilotl/pandacord/pull/39) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [site: redesign the homepage with a light and dark theme](https://github.com/Pandaquilotl/pandacord/pull/38) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Update Fluxer compatibility and add local chat utilities](https://github.com/imkylecat/influx/pull/4) on [imkylecat/influx](https://github.com/imkylecat/influx)
+- [plugin-pack: check inline world interface compatibility](https://github.com/Pandaquilotl/pandacord/pull/48) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [plugin-pack: scope export requirements to existing worlds](https://github.com/Pandaquilotl/pandacord/pull/47) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [plugin-pack: compare named world function signatures](https://github.com/Pandaquilotl/pandacord/pull/46) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [plugin-pack: reject newly required world exports](https://github.com/Pandaquilotl/pandacord/pull/45) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 <!-- prs:end -->
 
 ### Recent stars
