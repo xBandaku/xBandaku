@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=f694817f8ec2" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=323e401a9bd5" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -83,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Add opt-in automatic video fullscreen](https://github.com/pedrosouu/yt-tweaks/pull/64) on [pedrosouu/yt-tweaks](https://github.com/pedrosouu/yt-tweaks)
 - [Update Fluxer compatibility and add local chat utilities](https://github.com/imkylecat/influx/pull/4) on [imkylecat/influx](https://github.com/imkylecat/influx)
 - [plugin-pack: check inline world interface compatibility](https://github.com/Pandaquilotl/pandacord/pull/48) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [plugin-pack: scope export requirements to existing worlds](https://github.com/Pandaquilotl/pandacord/pull/47) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [plugin-pack: compare named world function signatures](https://github.com/Pandaquilotl/pandacord/pull/46) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [plugin-pack: reject newly required world exports](https://github.com/Pandaquilotl/pandacord/pull/45) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 <!-- prs:end -->
 
 ### Recent stars
