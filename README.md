@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=0db37b83edf5" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=8edfde81b74b" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -54,7 +54,7 @@
 <!-- contributed:start -->
 - [Deadlineem/Extras\_Addon](https://github.com/Deadlineem/Extras_Addon) — [Merged PR: Update Extras-Addon.lua](https://github.com/Deadlineem/Extras_Addon/pull/91)
 - [kuska1/Material-Theme](https://github.com/kuska1/Material-Theme) — [Merged PR: fix: restore Store search, home card, calendar and Discovery Queue styling](https://github.com/kuska1/Material-Theme/pull/69)
-- [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord) — [Merged PR: inject: load Pandacord inside Discord, in a new installer window](https://github.com/Pandaquilotl/pandacord/pull/62)
+- [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord) — [Merged PR: sigs: find the gif star&\#39;s hooks in Discord 2.0.102169](https://github.com/Pandaquilotl/pandacord/pull/67)
 - [Pandaquilotl/pandacord-plugins](https://github.com/Pandaquilotl/pandacord-plugins) — [Merged PR: better-timestamps: correct daylight-saving rollover and UTC offset parsing](https://github.com/Pandaquilotl/pandacord-plugins/pull/15)
 - [Pandaquilotl/pandacord-runtime](https://github.com/Pandaquilotl/pandacord-runtime) — [Merged PR: pins: list new stable Discord builds the release passes on](https://github.com/Pandaquilotl/pandacord-runtime/pull/1)
 - [Zenix-Al/f95-zone-highlighter](https://github.com/Zenix-Al/f95-zone-highlighter) — [Merged PR: Remember dismissed notices, show library site blocks, harden test runner, upgrade happy-dom](https://github.com/Zenix-Al/f95-zone-highlighter/pull/83)
@@ -84,11 +84,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [sigs: find every hook target in Discord 2.0.102200 and 2.0.102201](https://github.com/Pandaquilotl/pandacord/pull/69) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [sigs: find the gif star&\#39;s hooks in Discord 2.0.102169](https://github.com/Pandaquilotl/pandacord/pull/67) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [inject: let uninstall delete Pandacord&\#39;s own folder](https://github.com/Pandaquilotl/pandacord/pull/66) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [inject: keep one Start menu shortcut, list Pandacord in installed apps](https://github.com/Pandaquilotl/pandacord/pull/65) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [desktop: keep the user panel in place beside the open folders&\#39; column](https://github.com/Pandaquilotl/pandacord/pull/63) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [inject: load Pandacord inside Discord, in a new installer window](https://github.com/Pandaquilotl/pandacord/pull/62) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [sigs: find every hook target in Discord 2.0.102155](https://github.com/Pandaquilotl/pandacord/pull/61) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [pins: list new stable Discord builds the release passes on](https://github.com/Pandaquilotl/pandacord-runtime/pull/1) on [Pandaquilotl/pandacord-runtime](https://github.com/Pandaquilotl/pandacord-runtime)
-- [check: report new Discord builds and keep the supported list current](https://github.com/Pandaquilotl/pandacord/pull/59) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 <!-- prs:end -->
 
 ### Recent stars
