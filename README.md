@@ -30,7 +30,7 @@
 <p align="center">
   <a href="https://github.com/xBandaku/HUD-Live-OLED"><img src="assets/projects/hud-live-oled-stats.svg?v=bd57aa5cf344" width="32%" alt="HUD Live OLED — Windows wallpaper HUD with system stats, audio visualization, themes, and OLED care." /></a>
   <a href="https://github.com/xBandaku/HideOwnStreamPreview"><img src="assets/projects/hide-own-stream-preview-stats.svg?v=e7792e0b9386" width="32%" alt="HideOwnStreamPreview — Equicord plugin that hides your floating screen-share preview while keeping your stream running." /></a>
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=8edfde81b74b" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=192f43dfa1c2" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
 </p>
 
 <details>
@@ -84,11 +84,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [sigs: find every hook target in Discord 2.0.102200 and 2.0.102201](https://github.com/Pandaquilotl/pandacord/pull/69) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [sigs: find the gif star&\#39;s hooks in Discord 2.0.102169](https://github.com/Pandaquilotl/pandacord/pull/67) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [inject: let uninstall delete Pandacord&\#39;s own folder](https://github.com/Pandaquilotl/pandacord/pull/66) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [inject: keep one Start menu shortcut, list Pandacord in installed apps](https://github.com/Pandaquilotl/pandacord/pull/65) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [desktop: keep the user panel in place beside the open folders&\#39; column](https://github.com/Pandaquilotl/pandacord/pull/63) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Mark v68.5.60 as released in the changelog](https://github.com/xBandaku/TwitchAdSolutions/pull/116) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Fix vaft reload loops and freezes after opening ads, and video-swap-new freezes in long breaks](https://github.com/xBandaku/TwitchAdSolutions/pull/115) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102213](https://github.com/Pandaquilotl/pandacord/pull/69) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Prepare v68.5.59 release notes](https://github.com/xBandaku/TwitchAdSolutions/pull/114) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Line backups up by segment number, skip ended backups, optional open backup](https://github.com/xBandaku/TwitchAdSolutions/pull/113) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
