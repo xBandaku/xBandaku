@@ -126,9 +126,10 @@ $languageLogos = @{
 }
 $languageBadges = $languages | ForEach-Object {
     $name = [string]$_
-    $slug = [Uri]::EscapeDataString($name)
+    # Shields splits badge paths on '-' and reads '_' as a space, so literal ones are doubled.
+    $slug = [Uri]::EscapeDataString($name.Replace('-', '--').Replace('_', '__'))
     $logo = if ($languageLogos.ContainsKey($name)) { '&amp;logo=' + $languageLogos[$name] + '&amp;logoColor=white' } else { '' }
-    '  <img alt="{0}" src="https://img.shields.io/badge/{1}-{1}-242424?style=for-the-badge{2}" />' -f ([Net.WebUtility]::HtmlEncode($name)), $slug, $logo
+    '  <img alt="{0}" src="https://img.shields.io/badge/{1}-242424?style=for-the-badge{2}" />' -f ([Net.WebUtility]::HtmlEncode($name)), $slug, $logo
 }
 $languagePattern = '(?s)<!-- languages:start -->.*?<!-- languages:end -->'
 if (![regex]::IsMatch($readme, $languagePattern)) { throw 'Missing README section: languages' }
@@ -145,13 +146,12 @@ $svg = '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox
 
 # Update locally hosted featured cards from the same public repository data.
 $featured = @{
-    'xBandaku/HUD-Live-OLED' = 'hud-live-oled-stats'
-    'xBandaku/HideOwnStreamPreview' = 'hide-own-stream-preview-stats'
     'xBandaku/GLSS' = 'glss-stats'
     'xBandaku/GLQS' = 'glqs-stats'
     'Deadlineem/Extras_Addon' = 'extras-addon'
     'Zenix-Al/f95-zone-highlighter' = 'f95-zone-highlighter'
     'xBandaku/TwitchAdSolutions' = 'twitchadsolutions'
+    'xBandaku/outpost-modbot' = 'outpost-modbot'
 }
 $projectCards = @{}
 foreach ($name in $featured.Keys) {
