@@ -83,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Fix card counts, TwitchAdSolutions copy, and Windows and PowerShell badges](https://github.com/xBandaku/xBandaku/pull/23) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
+- [Support Girl Life 0.9.9.6 \(v0.4\)](https://github.com/xBandaku/GLSS/pull/9) on [xBandaku/GLSS](https://github.com/xBandaku/GLSS)
 - [Fix featured links and language badges, add outpost-modbot card, update banner](https://github.com/xBandaku/xBandaku/pull/22) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 - [docs: live ad test results for vaft and video-swap-new](https://github.com/xBandaku/TwitchAdSolutions/pull/120) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [sigs: find every hook target in Discord 2.0.102200 to 2.0.102225](https://github.com/Pandaquilotl/pandacord/pull/72) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102222](https://github.com/Pandaquilotl/pandacord/pull/71) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [fix: play a clean vaft backup found after blanked ads](https://github.com/xBandaku/TwitchAdSolutions/pull/119) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
