@@ -84,11 +84,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [Mark v68.5.60 as released in the changelog](https://github.com/xBandaku/TwitchAdSolutions/pull/116) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Fix vaft reload loops and freezes after opening ads, and video-swap-new freezes in long breaks](https://github.com/xBandaku/TwitchAdSolutions/pull/115) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102213](https://github.com/Pandaquilotl/pandacord/pull/69) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [Prepare v68.5.59 release notes](https://github.com/xBandaku/TwitchAdSolutions/pull/114) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Line backups up by segment number, skip ended backups, optional open backup](https://github.com/xBandaku/TwitchAdSolutions/pull/113) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [docs: live ad test results for vaft and video-swap-new](https://github.com/xBandaku/TwitchAdSolutions/pull/120) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102225](https://github.com/Pandaquilotl/pandacord/pull/72) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102222](https://github.com/Pandaquilotl/pandacord/pull/71) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [fix: play a clean vaft backup found after blanked ads](https://github.com/xBandaku/TwitchAdSolutions/pull/119) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [fix: keep a reopened vaft backup in step with the player](https://github.com/xBandaku/TwitchAdSolutions/pull/118) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
