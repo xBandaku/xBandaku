@@ -17,18 +17,18 @@
 </p>
 
 <p align="center">
-  <img alt="PowerShell" src="assets/badges/powershell.svg" />
+  <img alt="PowerShell" src="assets/badges/powershell.svg?v=2f0c3e5491d0" />
   <img alt="Markdown" src="https://img.shields.io/badge/Markdown-242424?style=for-the-badge&amp;logo=markdown&amp;logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/Git-242424?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-242424?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-242424?style=for-the-badge&amp;logo=windows&amp;logoColor=white" />
+  <img alt="Windows" src="assets/badges/windows.svg" />
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-242424?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" />
 </p>
 
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=192f43dfa1c2" width="32%" alt="TwitchAdSolutions — JavaScript tools for diagnosing and addressing Twitch ads." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=bd046a2d1abf" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
   <a href="https://github.com/xBandaku/outpost-modbot"><img src="assets/projects/outpost-modbot.svg?v=20dce2304aba" width="32%" alt="outpost-modbot — moderation, community, and server-management bot for Outpost, with automod, tickets, modmail, and a web dashboard." /></a>
 </p>
 

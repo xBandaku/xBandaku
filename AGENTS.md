@@ -18,7 +18,7 @@ GitHub profile repo (`xBandaku/xBandaku`): the deliverable is `README.md` plus h
 - Featured cards in `assets/projects/` are only partially regenerated: the updater rewrites `<g id="license-badge">` and `<g id="repo-metadata">`. New auto-updated cards need an entry in `$featured` (plus an `extras` fetch for contributed repos) and a `<g id="repo-metadata">` group; otherwise the updater skips the card or throws. Other card copy and artwork persist.
 - `assets/github-snake*.svg` are generated; do not hand-edit.
 - README uses `*-stats.svg` variants for GLSS and GLQS. Their plain counterparts, all HUD Live OLED and HideOwnStreamPreview cards, and `assets/intro.svg` are unused; check README references before editing artwork.
-- Featured card URLs carry `?v=<hash>` to bypass GitHub image caching. `Update-Profile.ps1` recalculates it; after editing a card manually, rerun it or bump the hash. The `assets/banner.svg` URL carries the same kind of hash, but the updater does not touch it: after editing the banner, set it to the first 12 characters of the file's SHA-256. Pushes touching only `assets/**` do not trigger the refresh workflow.
+- Featured card URLs carry `?v=<hash>` to bypass GitHub image caching. `Update-Profile.ps1` recalculates it; after editing a card manually, rerun it or bump the hash. The `assets/banner.svg` and `assets/badges/powershell.svg` URLs carry the same kind of hash, but the updater does not touch them: after editing either file, set its hash to the first 12 characters of the file's SHA-256. Pushes touching only `assets/**` do not trigger the refresh workflow.
 
 ## Workflow gotchas
 
