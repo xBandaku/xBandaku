@@ -19,6 +19,9 @@ function Safe-Text([string]$text) {
     $text = [Net.WebUtility]::HtmlEncode(($text -replace '[\r\n]+', ' '))
     [regex]::Replace($text, '([\\`*_{}\[\]()#!|~])', '\$1')
 }
+function Count-Text([int]$count, [string]$noun) {
+    if ($count -eq 1) { "$count $noun" } else { "$count ${noun}s" }
+}
 function Repo-Line($repo) {
     $line = '- [' + (Safe-Text $repo.full_name) + '](' + $repo.html_url + ')'
     if ($repo.description) { $line += ' — ' + (Safe-Text $repo.description) }
@@ -174,8 +177,8 @@ foreach ($name in $featured.Keys) {
         '<text x="352" y="144" fill="#b5b5b5" font-size="9" font-weight="600">' + $licenseName + '</text></g>'
     $metadata = $licenseBadge + '<g id="repo-metadata">' +
         '<text x="64" y="145" fill="#b5b5b5" font-size="11">' + $language + '</text>' +
-        '<text x="147" y="145" fill="#b5b5b5" font-size="11">★ ' + [int]$repo.stargazers_count + ' stars</text>' +
-        '<text x="230" y="145" fill="#b5b5b5" font-size="11">⑂ ' + [int]$repo.forks_count + ' forks</text></g>'
+        '<text x="147" y="145" fill="#b5b5b5" font-size="11">★ ' + (Count-Text $repo.stargazers_count 'star') + '</text>' +
+        '<text x="230" y="145" fill="#b5b5b5" font-size="11">⑂ ' + (Count-Text $repo.forks_count 'fork') + '</text></g>'
     $cardPath = Join-Path $root ('assets/projects/' + $featured[$name] + '.svg')
     $card = [IO.File]::ReadAllText($cardPath)
     $card = [regex]::Replace($card, 'height="(?:166|194)" viewBox="0 0 430 (?:166|194)"', 'height="166" viewBox="0 0 430 166"')
