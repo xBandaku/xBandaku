@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="xPandaku. I build Windows desktop tools, live wallpaper HUDs, game mods, and plugins." />
+  <img src="assets/banner.svg?v=cbf175ff5a31" alt="xPandaku. I build game mods, userscripts, and community bots." />
 </p>
 
 <p align="center">
