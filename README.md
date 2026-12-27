@@ -28,7 +28,7 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=bd046a2d1abf" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=02890f3e42f6" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
   <a href="https://github.com/xBandaku/outpost-modbot"><img src="assets/projects/outpost-modbot.svg?v=20dce2304aba" width="32%" alt="outpost-modbot — moderation, community, and server-management bot for Outpost, with automod, tickets, modmail, and a web dashboard." /></a>
 </p>
 
@@ -83,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [Fix card counts, TwitchAdSolutions copy, and Windows and PowerShell badges](https://github.com/xBandaku/xBandaku/pull/23) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Support Girl Life 0.9.9.6 \(v0.4\)](https://github.com/xBandaku/GLSS/pull/9) on [xBandaku/GLSS](https://github.com/xBandaku/GLSS)
-- [Fix featured links and language badges, add outpost-modbot card, update banner](https://github.com/xBandaku/xBandaku/pull/22) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [docs: live ad test results for vaft and video-swap-new](https://github.com/xBandaku/TwitchAdSolutions/pull/120) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102225](https://github.com/Pandaquilotl/pandacord/pull/72) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Skip the no-live-segments reload during an all-ad preroll](https://github.com/xBandaku/TwitchAdSolutions/pull/130) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102243](https://github.com/Pandaquilotl/pandacord/pull/74) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Neutralize FetchAds GQL payloads and hide leftover Twitch ad overlays](https://github.com/xBandaku/TwitchAdSolutions/pull/127) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Separate browser extension README and package release zips](https://github.com/xBandaku/TwitchAdSolutions/pull/129) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Add Firefox and Chrome MV3 browser extension MVP](https://github.com/xBandaku/TwitchAdSolutions/pull/128) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
