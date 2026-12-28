@@ -28,7 +28,7 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=02890f3e42f6" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=a684e2b31f44" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
   <a href="https://github.com/xBandaku/outpost-modbot"><img src="assets/projects/outpost-modbot.svg?v=20dce2304aba" width="32%" alt="outpost-modbot — moderation, community, and server-management bot for Outpost, with automod, tickets, modmail, and a web dashboard." /></a>
 </p>
 
@@ -75,7 +75,7 @@
 <!-- projects:start -->
 - [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Frozen old Pandacord update site, kept so older installs can move to Pandaquilotl/pandacord-runtime. Source: https://github.com/Pandaquilotl/pandacord
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
-- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking scripts for userscript managers and uBlock Origin. vaft and video-swap-new switch to ad-free backup streams or strip ad segments.
+- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking userscripts \(vaft, video-swap-new, strip\), uBlock Origin scripts, and an experimental Chrome/Firefox browser extension.
 - [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
 - [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
 <!-- projects:end -->
@@ -83,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102259](https://github.com/Pandaquilotl/pandacord/pull/76) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102249](https://github.com/Pandaquilotl/pandacord/pull/75) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Stop browse-page ad slots from blanking /directory](https://github.com/xBandaku/TwitchAdSolutions/pull/132) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [Skip the no-live-segments reload during an all-ad preroll](https://github.com/xBandaku/TwitchAdSolutions/pull/130) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [sigs: find every hook target in Discord 2.0.102200 to 2.0.102243](https://github.com/Pandaquilotl/pandacord/pull/74) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [Neutralize FetchAds GQL payloads and hide leftover Twitch ad overlays](https://github.com/xBandaku/TwitchAdSolutions/pull/127) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Separate browser extension README and package release zips](https://github.com/xBandaku/TwitchAdSolutions/pull/129) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Add Firefox and Chrome MV3 browser extension MVP](https://github.com/xBandaku/TwitchAdSolutions/pull/128) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 <!-- prs:end -->
 
 ### Recent stars
