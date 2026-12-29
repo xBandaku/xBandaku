@@ -83,11 +83,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [sigs: find every hook target in Discord 2.0.102272](https://github.com/Pandaquilotl/pandacord/pull/83) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [sigs: find every hook target in Discord 2.0.102265](https://github.com/Pandaquilotl/pandacord/pull/77) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [sigs: find every hook target in Discord 2.0.102200 to 2.0.102259](https://github.com/Pandaquilotl/pandacord/pull/76) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [sigs: find every hook target in Discord 2.0.102200 to 2.0.102249](https://github.com/Pandaquilotl/pandacord/pull/75) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [Stop browse-page ad slots from blanking /directory](https://github.com/xBandaku/TwitchAdSolutions/pull/132) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Skip the no-live-segments reload during an all-ad preroll](https://github.com/xBandaku/TwitchAdSolutions/pull/130) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102243](https://github.com/Pandaquilotl/pandacord/pull/74) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 <!-- prs:end -->
 
 ### Recent stars
