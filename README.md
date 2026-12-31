@@ -89,23 +89,23 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
-- [xBandaku/win11-macos-iso-kit](https://github.com/xBandaku/win11-macos-iso-kit) — Build kit for a customized Windows 11 ISO with a macOS-inspired look and setup
-- [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
-- [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Frozen old Pandacord update site, kept so older installs can move to Pandaquilotl/pandacord-runtime. Source: https://github.com/Pandaquilotl/pandacord
-- [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
-- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking userscripts \(vaft, video-swap-new, strip\), uBlock Origin scripts, and an experimental Chrome/Firefox browser extension.
-- [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — GLSS - Girl Life School Skip: a mod for Girl Life \(ECV, 18+\) that automates or skips the in-game school and university routines
-- [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life ECV. One in-game menu for clothing, stats, money, relationships, jobs, presets and more.
+- [xBandaku/win11-macos-iso-kit](https://github.com/xBandaku/win11-macos-iso-kit) — Build kit that turns an official Windows 11 x64 ISO into a customized installer with a macOS-style desktop and optional control for AI agents.
+- [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube) — Browser extension for Chrome, Edge, and Firefox that customizes YouTube, including hiding Shorts, disabling playback pause prompts, and changing the video layout.
+- [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Legacy, frozen Pandacord update site kept so older installs can migrate to Pandaquilotl/pandacord-runtime.
+- [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community, and server-management bot for Outpost, a Fluxer fork, with automod, tickets, modmail, leveling, role menus, logging, and a web dashboard.
+- [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking scripts for userscript managers and uBlock Origin, with an experimental browser extension for Chrome and Firefox.
+- [xBandaku/GLSS](https://github.com/xBandaku/GLSS) — Mod for Girl Life: English Community Version \(18+\) that makes the school and university routines optional.
+- [xBandaku/GLQS](https://github.com/xBandaku/GLQS) — Quick-setup cheat mod for Girl Life \(18+\) with an in-game menu for clothing, money, skills, relationships, jobs, and character presets.
 <!-- projects:end -->
 
 ### Recent pull requests
 
 <!-- prs:start -->
+- [Clarify Greasemonkey compatibility](https://github.com/xBandaku/TwitchAdSolutions/pull/137) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Drop README store-URL placeholder requirement](https://github.com/xBandaku/PandaTube/pull/23) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
+- [Refresh README](https://github.com/xBandaku/GLQS/pull/13) on [xBandaku/GLQS](https://github.com/xBandaku/GLQS)
 - [Refresh README](https://github.com/xBandaku/xBandaku/pull/27) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Refresh README](https://github.com/xBandaku/TwitchAdSolutions/pull/136) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
 - [Prevent repeated profile refresh runs](https://github.com/xBandaku/xBandaku/pull/26) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Refresh README](https://github.com/xBandaku/PandaTube/pull/22) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
-- [Refresh README](https://github.com/xBandaku/GLSS/pull/15) on [xBandaku/GLSS](https://github.com/xBandaku/GLSS)
 <!-- prs:end -->
 
 ### Recent stars
