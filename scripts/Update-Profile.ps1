@@ -32,7 +32,27 @@ $mergedQuery = [Uri]::EscapeDataString("author:$user is:pr is:merged is:public")
 $jobs = @{
     pulls = Start-ThreadJob -Name 'pulls' -ArgumentList $headers, $query -ScriptBlock {
         param($requestHeaders, $searchQuery)
-        Invoke-RestMethod -Uri ('https://api.github.com/search/issues?q=' + $searchQuery + '&sort=updated&order=desc&per_page=5') -Headers $requestHeaders
+        $selected = @()
+        for ($page = 1; $page -le 10; $page++) {
+            $response = Invoke-RestMethod -Uri ('https://api.github.com/search/issues?q=' + $searchQuery + "&sort=updated&order=desc&per_page=100&page=$page") -Headers $requestHeaders
+            $batch = @($response.items)
+            foreach ($pull in $batch) {
+                $isProfileRefresh = $false
+                if ($pull.repository_url -eq 'https://api.github.com/repos/xBandaku/xBandaku') {
+                    $headBranch = $null
+                    if ($pull.PSObject.Properties['head'] -and $pull.head) {
+                        $headBranch = $pull.head.ref
+                    }
+                    $isProfileRefresh = ($pull.title -eq 'Refresh public GitHub activity') -or ($headBranch -eq 'profile-refresh')
+                }
+                if (!$isProfileRefresh) {
+                    $selected += $pull
+                    if ($selected.Count -ge 5) { break }
+                }
+            }
+            if ($selected.Count -ge 5 -or $batch.Count -lt 100) { break }
+        }
+        [pscustomobject]@{ items = @($selected) }
     }
     contributions = Start-ThreadJob -Name 'contributions' -ArgumentList $headers, $mergedQuery -ScriptBlock {
         param($requestHeaders, $searchQuery)
