@@ -28,7 +28,7 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=a684e2b31f44" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=68e27835ed60" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
   <a href="https://github.com/xBandaku/outpost-modbot"><img src="assets/projects/outpost-modbot.svg?v=20dce2304aba" width="32%" alt="outpost-modbot — moderation, community, and server-management bot for Outpost, with automod, tickets, modmail, and a web dashboard." /></a>
 </p>
 
@@ -73,6 +73,8 @@
 <sub>Non-fork repositories, newest first.</sub>
 
 <!-- projects:start -->
+- [xBandaku/win11-macos-iso-kit](https://github.com/xBandaku/win11-macos-iso-kit) — Build kit for a customized Windows 11 ISO with a macOS-inspired look and setup
+- [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
 - [xBandaku/pandacord-runtime](https://github.com/xBandaku/pandacord-runtime) — Frozen old Pandacord update site, kept so older installs can move to Pandaquilotl/pandacord-runtime. Source: https://github.com/Pandaquilotl/pandacord
 - [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot) — Moderation, community and server-management bot for Outpost \(a Fluxer fork\): automod with scam-link detection, cases, tickets, modmail, leveling, role menus, logging and a web dashboard.
 - [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions) — Twitch ad-blocking userscripts \(vaft, video-swap-new, strip\), uBlock Origin scripts, and an experimental Chrome/Firefox browser extension.
@@ -83,11 +85,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [sigs: find every hook target in Discord 2.0.102272](https://github.com/Pandaquilotl/pandacord/pull/83) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [sigs: find every hook target in Discord 2.0.102265](https://github.com/Pandaquilotl/pandacord/pull/77) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102259](https://github.com/Pandaquilotl/pandacord/pull/76) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [sigs: find every hook target in Discord 2.0.102200 to 2.0.102249](https://github.com/Pandaquilotl/pandacord/pull/75) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
-- [Stop browse-page ad slots from blanking /directory](https://github.com/xBandaku/TwitchAdSolutions/pull/132) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Open profile refresh updates as pull requests](https://github.com/xBandaku/xBandaku/pull/24) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
+- [Bump version to 1.4.0](https://github.com/xBandaku/outpost-modbot/pull/2) on [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot)
+- [Bump version to 0.41.2](https://github.com/xBandaku/GLQS/pull/12) on [xBandaku/GLQS](https://github.com/xBandaku/GLQS)
+- [Release 2026.12.31](https://github.com/xBandaku/PandaTube/pull/21) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
+- [Add an auto-fullscreen quick toggle to the toolbar popup](https://github.com/xBandaku/PandaTube/pull/20) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
 <!-- prs:end -->
 
 ### Recent stars
