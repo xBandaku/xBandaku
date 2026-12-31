@@ -101,11 +101,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
-- [Open profile refresh updates as pull requests](https://github.com/xBandaku/xBandaku/pull/24) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Bump version to 1.4.0](https://github.com/xBandaku/outpost-modbot/pull/2) on [xBandaku/outpost-modbot](https://github.com/xBandaku/outpost-modbot)
-- [Bump version to 0.41.2](https://github.com/xBandaku/GLQS/pull/12) on [xBandaku/GLQS](https://github.com/xBandaku/GLQS)
-- [Release 2026.12.31](https://github.com/xBandaku/PandaTube/pull/21) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
-- [Add an auto-fullscreen quick toggle to the toolbar popup](https://github.com/xBandaku/PandaTube/pull/20) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
+- [Refresh README](https://github.com/xBandaku/xBandaku/pull/27) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
+- [Refresh README](https://github.com/xBandaku/TwitchAdSolutions/pull/136) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
+- [Prevent repeated profile refresh runs](https://github.com/xBandaku/xBandaku/pull/26) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
+- [Refresh README](https://github.com/xBandaku/PandaTube/pull/22) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
+- [Refresh README](https://github.com/xBandaku/GLSS/pull/15) on [xBandaku/GLSS](https://github.com/xBandaku/GLSS)
 <!-- prs:end -->
 
 ### Recent stars
