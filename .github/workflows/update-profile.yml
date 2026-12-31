@@ -9,7 +9,6 @@ on:
       - scripts/Update-Profile.ps1
       - scripts/grow-snake.py
       - .github/workflows/update-profile.yml
-      - README.md
 permissions:
   contents: read
 concurrency:
