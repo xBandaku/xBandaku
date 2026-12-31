@@ -11,7 +11,7 @@ on:
       - .github/workflows/update-profile.yml
       - README.md
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: profile-refresh
   cancel-in-progress: false
@@ -19,8 +19,13 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
       - name: Update public activity
         shell: pwsh
         env:
@@ -38,12 +43,36 @@ jobs:
       - name: Add growth and prevent snake crossings
         run: python3 scripts/grow-snake.py assets/github-snake.svg assets/github-snake-dark.svg
       - name: Commit profile updates
+        id: commit
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/projects/*.svg README.md assets/stats.svg assets/github-snake.svg assets/github-snake-dark.svg
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh public GitHub activity"
-            git push
+          if git diff --cached --quiet; then
+            echo "No profile changes; nothing to push."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git switch -c profile-refresh
+          git commit -m "Refresh public GitHub activity"
+          git push --force origin HEAD:profile-refresh
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Open profile refresh pull request
+        if: steps.commit.outputs.pushed == 'true'
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          existing=$(gh pr list --state open --head profile-refresh --base main --json number --jq '.[0].number') || existing=""
+          if [ -n "$existing" ]; then
+            echo "Pull request #$existing from profile-refresh to main is already open."
+          elif gh pr create --head profile-refresh --base main --title "Refresh public GitHub activity" --body "Automated profile activity refresh."; then
+            echo "Opened pull request from profile-refresh to main."
+          else
+            echo "::warning::Could not open a pull request from profile-refresh to main. The repository may not allow GitHub Actions to create pull requests. The refreshed files are on profile-refresh; the repository owner can open the pull request manually."
+            exit 1
           fi
