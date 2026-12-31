@@ -28,8 +28,19 @@
 <h2 align="center">Featured projects</h2>
 
 <p align="center">
-  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=68e27835ed60" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin." /></a>
-  <a href="https://github.com/xBandaku/outpost-modbot"><img src="assets/projects/outpost-modbot.svg?v=20dce2304aba" width="32%" alt="outpost-modbot — moderation, community, and server-management bot for Outpost, with automod, tickets, modmail, and a web dashboard." /></a>
+  <a href="https://github.com/xBandaku/TwitchAdSolutions"><img src="assets/projects/twitchadsolutions.svg?v=68e27835ed60" width="32%" alt="TwitchAdSolutions — Twitch ad-blocking scripts for userscript managers and uBlock Origin, with an experimental Chrome/Firefox browser extension." /></a>
+  <a href="https://github.com/xBandaku/outpost-modbot"><img src="assets/projects/outpost-modbot.svg?v=20dce2304aba" width="32%" alt="outpost-modbot — moderation, community, and server-management bot for Outpost, with automod, tickets, modmail, role menus, and a web dashboard." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/xBandaku/PandaTube"><strong>PandaTube</strong></a> — browser extension for customizing YouTube, based on <a href="https://github.com/pedrosouu/yt-tweaks">yt-tweaks</a>
+</p>
+
+<p align="center">
+  <strong>Latest releases:</strong><br>
+  TwitchAdSolutions <a href="https://github.com/xBandaku/TwitchAdSolutions/releases/tag/v68.5.67">v68.5.67</a> ·
+  outpost-modbot <a href="https://github.com/xBandaku/outpost-modbot/releases/tag/v1.4.0">v1.4.0</a> ·
+  PandaTube <a href="https://github.com/xBandaku/PandaTube/releases/tag/v2026.12.31">v2026.12.31</a>
 </p>
 
 <details>
@@ -38,6 +49,11 @@
 <p align="center">
   <a href="https://github.com/xBandaku/GLSS"><img src="assets/projects/glss-stats.svg?v=54e095ff7679" width="32%" alt="GLSS — Girl Life mod (18+) that automates school and university routines." /></a>
   <a href="https://github.com/xBandaku/GLQS"><img src="assets/projects/glqs-stats.svg?v=62e6f393c393" width="32%" alt="GLQS — Girl Life Quick Start (18+), with in-game setup, cheats, and character presets." /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/xBandaku/GLSS">GLSS</a> <a href="https://github.com/xBandaku/GLSS/releases/tag/v0.4.3">v0.4.3</a> ·
+  <a href="https://github.com/xBandaku/GLQS">GLQS</a> <a href="https://github.com/xBandaku/GLQS/releases/tag/v0.41.2">v0.41.2</a>
 </p>
 
 </details>
