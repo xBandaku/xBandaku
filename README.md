@@ -101,11 +101,11 @@
 ### Recent pull requests
 
 <!-- prs:start -->
+- [sigs: find the message box in Discord 2.0.102344](https://github.com/Pandaquilotl/pandacord/pull/89) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
+- [Add optional DeArrow titles and thumbnails](https://github.com/xBandaku/PandaTube/pull/24) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
+- [v1.2 preview: merge v1.2-dev into main](https://github.com/xBandaku/win11-macos-iso-kit/pull/1) on [xBandaku/win11-macos-iso-kit](https://github.com/xBandaku/win11-macos-iso-kit)
+- [sigs: find every hook target in Discord 2.0.102310](https://github.com/Pandaquilotl/pandacord/pull/88) on [Pandaquilotl/pandacord](https://github.com/Pandaquilotl/pandacord)
 - [Clarify Greasemonkey compatibility](https://github.com/xBandaku/TwitchAdSolutions/pull/137) on [xBandaku/TwitchAdSolutions](https://github.com/xBandaku/TwitchAdSolutions)
-- [Drop README store-URL placeholder requirement](https://github.com/xBandaku/PandaTube/pull/23) on [xBandaku/PandaTube](https://github.com/xBandaku/PandaTube)
-- [Refresh README](https://github.com/xBandaku/GLQS/pull/13) on [xBandaku/GLQS](https://github.com/xBandaku/GLQS)
-- [Refresh README](https://github.com/xBandaku/xBandaku/pull/27) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
-- [Prevent repeated profile refresh runs](https://github.com/xBandaku/xBandaku/pull/26) on [xBandaku/xBandaku](https://github.com/xBandaku/xBandaku)
 <!-- prs:end -->
 
 ### Recent stars
